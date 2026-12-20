@@ -1,0 +1,61 @@
+{
+  "status": "validated",
+  "hypothesis": "The exclusion of peer-to-peer transfers may account for only part of the revision. A residual would suggest another change in coverage.",
+  "question": "Across other recast periods, does each reduction equal the peer-to-peer volume removed for that period?",
+  "citations": [
+    "M1",
+    "M2"
+  ],
+  "spans": [
+    {
+      "id": "M1",
+      "source_id": "M1",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 77,
+      "end": 97,
+      "quote": "Total payment volume"
+    },
+    {
+      "id": "M2",
+      "source_id": "M2",
+      "fact_id": null,
+      "concept": "exclusion",
+      "start": 146,
+      "end": 179,
+      "quote": "exclude peer-to-peer transactions"
+    },
+    {
+      "id": "M2",
+      "source_id": "M2",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 77,
+      "end": 97,
+      "quote": "Total payment volume"
+    }
+  ],
+  "attempts": 1,
+  "rejections": [],
+  "mode": "local",
+  "generated_at": "2026-12-17T15:49:54.615335+00:00",
+  "prompt_version": "payment-research/1.0",
+  "prompt_sha256": "8da33b66b73818fddbc0047726b6d1e5fec9f583a77af546ae00d99b267649c8",
+  "model": "qwen2.5-0.5b-instruct-q4_k_m",
+  "reason": "Local model selection. Controlled wording. Evidence links checked. Analyst judgment required.",
+  "input_sha256": "1396ecc02019b6e7ad80f15c55602f1fb1cf5e20ed2441f26dc58d29887ec941",
+  "evidence_sha256": "232e3b3ed63a82a81efdba77c4fe61299e32f6f6ab15e9089c541bff881114d4",
+  "fingerprint": "b13418-b06819177",
+  "claim_kind": "hypothesis",
+  "selection": {
+    "lead": "A",
+    "test": "crosscheck"
+  },
+  "concept": "exclusion",
+  "rationale": "The exclusion identifies a category to test. It does not quantify its contribution.",
+  "source_ids": [
+    "M1",
+    "M2"
+  ],
+  "fact_ids": []
+}

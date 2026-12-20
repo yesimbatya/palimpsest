@@ -1,0 +1,28 @@
+{
+  "period": "2025Q3",
+  "unit": "KZT million",
+  "sources": [
+    {
+      "id": "K5",
+      "title": "Q3 2025 interim statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312525278844/kspi-ex99_1.htm",
+      "available": "2025-11-13T12:49:05Z",
+      "locator": "Note 4 · pp. 12–13 · Three months ended 30 September 2025 · fourth amount column",
+      "sha256": "158bf4ca3c808026d6f82449254ef3722f815957c1f5c81a4722c91a26484010",
+      "fees": 132639,
+      "transaction": 123521,
+      "membership": 9118
+    },
+    {
+      "id": "K6",
+      "title": "Q3 2026 interim statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/1985487/000198548726000032/kspi-ex99_1.htm",
+      "available": "2026-11-12T11:03:22Z",
+      "locator": "Note 4 · pp. 12–13 · Three months ended 30 September 2025 · third amount column",
+      "sha256": "f6142307ffa85e51f54fdea9866b54ef0aa09cf66f70921028d2a7055bd6260d",
+      "fees": 132639,
+      "transaction": 123521,
+      "membership": 9118
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "ticker": "JNJ",
+  "unit": "USD millions",
+  "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "sales": {
+    "original": 94943,
+    "removed": 14953,
+    "prior": 79990,
+    "current": 85159
+  },
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "medicine": {
+    "total": [
+      54759,
+      56964,
+      60401
+    ],
+    "stelara": [
+      10858,
+      10361,
+      6078
+    ],
+    "darzalex": [
+      9744,
+      11670,
+      14351
+    ],
+    "caplyta": [
+      0,
+      0,
+      700
+    ],
+    "tremfya": [
+      3147,
+      3670,
+      5155
+    ]
+  },
+  "acquired": "2025-04-02",
+  "quarter": {
+    "years": [
+      2025,
+      2026
+    ],
+    "priorStart": "2024-12-30",
+    "priorEnd": "2025-03-30",
+    "medicine": {
+      "total": [
+        13873,
+        15426
+      ],
+      "darzalex": [
+        3237,
+        3964
+      ],
+      "caplyta": [
+        0,
+        270
+      ],
+      "stelara": [
+        1625,
+        656
+      ],
+      "tremfya": [
+        956,
+        1608
+      ]
+    },
+    "source": {
+      "year": 2026,
+      "accn": "0000200406-26-000087",
+      "filed": "2026-04-22",
+      "accepted": "2026-04-22T20:02:41.000Z",
+      "start": "2025-12-29",
+      "end": "2026-03-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000087/jnj-20260329.htm",
+      "locator": "Innovative Medicine, pp. 28–29 and product sales by segment",
+      "sha256": "cf703bed21ec643b3a326ed99277622828d4bcff4f95b198df9ad8868542e7b2"
+    }
+  },
+  "opsTenths": {
+    "total": [
+      53,
+      74
+    ],
+    "darzalex": [
+      220,
+      178
+    ],
+    "tremfya": [
+      398,
+      638
+    ]
+  },
+  "question": "Can the rest of the medicines portfolio replace lost STELARA sales without relying on DARZALEX and the acquisition of CAPLYTA?",
+  "limit": "This measures contributions to reported sales growth. It cannot establish organic growth, profitability or the return on the acquisition.",
+  "sources": [
+    {
+      "year": 2022,
+      "accn": "0000200406-23-000016",
+      "filed": "2023-02-16",
+      "accepted": "2023-02-16T21:01:53.000Z",
+      "start": "2022-01-03",
+      "end": "2023-01-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+      "locator": "Sales to customers, p. 41 and Note 17, p. 75",
+      "sha256": "095aaf286b28152aa69ecfa1521f8c6bc4415b09c094daf45d9e31c43a7bd13b"
+    },
+    {
+      "year": 2023,
+      "accn": "0000200406-24-000013",
+      "filed": "2024-02-16",
+      "accepted": "2024-02-16T21:12:22.000Z",
+      "start": "2023-01-02",
+      "end": "2023-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm",
+      "locator": "Sales to customers, p. 45 and Kenvue, Note 21, p. 103",
+      "sha256": "4bc5dbb291b4c12eab650be6d48c62ba7674da615f61a9ab76575002dd760cd1"
+    },
+    {
+      "year": 2024,
+      "accn": "0000200406-25-000038",
+      "filed": "2025-02-13",
+      "accepted": "2025-02-13T21:07:39.000Z",
+      "start": "2024-01-01",
+      "end": "2024-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm",
+      "locator": "Innovative Medicine, p. 25 and Note 17, pp. 82–85",
+      "sha256": "35f5873cafd26a03d41fbbc3bdd57d1d48093d2370e37bbf2c6e323aaf140d00"
+    },
+    {
+      "year": 2025,
+      "accn": "0000200406-26-000016",
+      "filed": "2026-02-11",
+      "accepted": "2026-02-11T21:06:11.000Z",
+      "start": "2024-12-30",
+      "end": "2025-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "locator": "Innovative Medicine, pp. 25–26 and Note 17, pp. 83–86",
+      "sha256": "0dab6b688bbc2fc5d1da5bc895b6b3aae31ff289e87983aaf78651aaeffe117f"
+    }
+  ]
+}

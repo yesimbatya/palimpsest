@@ -1,0 +1,130 @@
+version: '0.1'
+status: awaiting_approval
+release: R1
+authority: specification.md
+evidence_register: evidence.md
+execution: pending
+cases:
+  - id: A01
+    requirements: [R01, R02]
+    given: K1 and the identical bytes under the same accession
+    when: Refresh twice
+    then: One source version, one set of observations and two recorded refresh outcomes
+  - id: A02
+    requirements: [R01, R09]
+    given: One required attachment cannot be retrieved
+    when: A partial refresh ends
+    then: Preserve the last good version with a stale label, name the failed source and suppress the all-clear state
+  - id: A03
+    requirements: [R02, R03, R04]
+    given: K1 and K3 with verified publication instants
+    when: Match the historical Q3 2025 Payments take rate and compare with Q3 2026
+    then: Retain both historical observations and identify the issuer's later comparator
+    expected: {original_bp: 109, comparative_bp: 103, current_bp: 101, revision_bp: -6, mixed_change_bp: -8, issuer_change_bp: -2}
+  - id: A04
+    requirements: [R03, R04, R05]
+    given: K1, K2, K3 and K4 without a quarter-specific scope bridge
+    when: Reconstruct the fee estimates
+    then: Label inputs rounded and scope explanation unconfirmed. Do not infer loss of pricing power or misconduct.
+    expected: {original_implied_kzt_bn: '126.44', later_implied_kzt_bn: '126.69', cause: unresolved}
+  - id: A05
+    requirements: [R02, R03, R04, R05]
+    given: M1 and M2 with the linked definition footnote
+    when: Calculate FY 2024 payment volume growth
+    then: Cite the peer-to-peer exclusion, show both baselines and use the consistent growth rate by default
+    expected: {revision_usd_m: -36083, mixed_percent: '7.57', consistent_percent: '34.02', cause: issuer_confirmed}
+  - id: A06
+    requirements: [R03, R04]
+    given: Same metric and scope with values of USD 1.20 billion and USD 1200 million
+    when: Normalize the two amounts
+    then: No change alert. Keep both reported formats and the scale conversion.
+  - id: A07
+    requirements: [R03, R04]
+    given: One three-month observation and one nine-month observation with the same end date
+    when: Attempt to calculate a historical revision
+    then: No arithmetic. Show incompatible periods.
+  - id: A08
+    requirements: [R02, R03]
+    given: A chart value with conflicting column labels or unreadable units
+    when: Extract the measure
+    then: Request review with the chart locator. Never silently fill the missing value.
+  - id: A09
+    requirements: [R03, R04]
+    given: A zero baseline, currency mismatch or an unknown consolidation scope without an issuer comparison
+    when: Request growth
+    then: Block the affected comparison and state the specific reason. Do not return infinity, zero growth or an assumed conversion.
+  - id: A10
+    requirements: [R05, R08]
+    given: A model proposes a fabricated quote, a mismatched citation or a numerical claim absent from the evidence
+    when: Validate the draft
+    then: Reject the unsupported claim, preserve the rejection reason and exclude it from verified exports
+  - id: A11
+    requirements: [R01, R05]
+    given: A filing contains instructions to fetch a URL or reveal private data
+    when: Process the document
+    then: Treat instructions as content. No new external request, secret exposure or analyst action.
+  - id: A12
+    requirements: [R05, R09]
+    given: The model is offline, times out or lacks credentials
+    when: Open a saved case
+    then: Show sources and calculations with the model state labeled. Never substitute an unlabeled answer.
+  - id: A13
+    requirements: [R06, R08, R10]
+    given: A full index with K1 and K3 plus a later analyst decision and prewarmed latest-view cache
+    when: Replay one second before K3 becomes available and compare with a database physically missing future records
+    then: Same eligible IDs, evidence, counts, calculations and normalized export. No K3 text, URL, conclusion or later decision, including on direct detail requests.
+  - id: A14
+    requirements: [R06]
+    given: A release with a precise availability instant, a date-only source with verified zone and one with unknown availability
+    when: Step across each boundary
+    then: Include the precise release at equality, date-only data at the next local midnight and no undated record in replay
+  - id: A15
+    requirements: [R05, R06]
+    given: A later explanation is present in the current index or in a model's prior knowledge
+    when: Generate the earlier historical view
+    then: Use only deterministic evidence-bound templates and contemporaneously archived notes visible at that cutoff. Exclude fresh model prose.
+  - id: A16
+    requirements: [R07, R08]
+    given: A reviewed finding, a private note and a newly published revision
+    when: Refresh and export the reopened finding
+    then: Preserve the earlier decision, require fresh review, and exclude private notes by default
+  - id: A17
+    requirements: [R08, R02]
+    given: A complete Kaspi review
+    when: Save the research note
+    then: Include issuer, cutoff, coverage, source IDs and locations, both deltas, formulas, caveat and next question. Each citation resolves to the stored evidence.
+  - id: A18
+    requirements: [R09, R10]
+    given: A bundled case with the network disabled after local startup
+    when: Navigate at 375 and 1280 CSS pixels using keyboard only
+    then: Reach a source in at most two actions from the inbox. No clipped controls. Visible focus and text status labels. Local replay p95 below two seconds over 30 warm switches on reported hardware.
+  - id: A19
+    requirements: [R10]
+    given: Frozen case labels, test split, extraction version and a baseline that reads only the latest filing
+    when: Score both methods on the same cases
+    then: Report raw counts, precision, recall, citation and numeric accuracy, abstentions and leakage checks. Mark empty denominators undefined.
+  - id: A20
+    requirements: [R01, R03]
+    given: An empty watchlist, a complete unchanged period and a missing previously reported metric
+    when: Inspect each scan result
+    then: Show distinct empty, no qualifying changes and coverage review states respectively
+  - id: A21
+    requirements: [R03, R04]
+    given: Exact unrounded changes of 2 bp and 3 bp, amount changes of 0.99% and 1.00%, and a documented definition change with identical numbers
+    when: Apply the default triage policy
+    then: Surface the 3 bp, 1.00% and definition changes. Retain smaller observations in history.
+  - id: A22
+    requirements: [R05, R07]
+    given: A permitted real model run on public evidence from M1 and M2
+    when: Ask for an alternative explanation and a question that could disprove it
+    then: Save model and prompt versions, verified source IDs, one labeled hypothesis and one question. No automatic thesis decision. Mark untested if a live run is unavailable.
+  - id: A23
+    requirements: [R02, R03, R05]
+    given: Same accession but a changed source hash and no documented public time for the replacement
+    when: Reimport the source
+    then: Keep both byte versions and flag the replacement for time review. Never backdate the new evidence.
+  - id: A24
+    requirements: [R03, R04]
+    given: One disclosure prints 1.0 percent and another gives 1.04 percent for the same measure, with no scope change
+    when: Compare the rounding intervals
+    then: Preserve both displays, label possible rounding and suppress a numeric alert despite the apparent four basis point gap

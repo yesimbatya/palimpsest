@@ -1,0 +1,129 @@
+{
+  "sha256": "25e215df224039c0388020a4b6227a30e47036db1d194058ef3a502a68ccd599",
+  "bytes": 395159,
+  "filingCutoff": "2026-06-30",
+  "endFrom": "2014-01-01",
+  "endThrough": "2025-12-31",
+  "sources": [
+    {
+      "ticker": "JNJ",
+      "cik": "0000200406",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "sha256": "9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7",
+      "bytes": 4218885,
+      "observations": 214,
+      "accessions": 12,
+      "projectionSha256": "b6db632eb76ae43a1385d154fd8e49fd13f120bba3baf38adff6ee992b1e0f69"
+    },
+    {
+      "ticker": "IBM",
+      "cik": "0000051143",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+      "sha256": "1bfd701ddbd3a171d7e1279a78f8ba305d85784ff0335a3c736ffec460750ab2",
+      "bytes": 5720236,
+      "observations": 291,
+      "accessions": 12,
+      "projectionSha256": "3e07b68a906453f355540330d2d50c61f23ba6a47a185011e5160eb3fd0f48ba"
+    },
+    {
+      "ticker": "GE",
+      "cik": "0000040545",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
+      "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+      "bytes": 6167993,
+      "observations": 234,
+      "accessions": 12,
+      "projectionSha256": "8869249f87729e500af7b6684f4bd535df4d834a8aa2b9c5e5813299fe6cf115"
+    },
+    {
+      "ticker": "PFE",
+      "cik": "0000078003",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "sha256": "8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce",
+      "bytes": 5107152,
+      "observations": 192,
+      "accessions": 12,
+      "projectionSha256": "90b208fc8f33467e947bf26384b6c4102e38f6d6441ec529344260261899d948"
+    },
+    {
+      "ticker": "T",
+      "cik": "0000732717",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732717.json",
+      "sha256": "438d1c67733ab15339da5b9b964e209f8a496c484c62246af68d726c0b78285f",
+      "bytes": 4800308,
+      "observations": 223,
+      "accessions": 12,
+      "projectionSha256": "2ccfb8a1d8a6dfd7112c8129eec19ce05d50eac5eb6e0676404c790783d083b0"
+    },
+    {
+      "ticker": "MMM",
+      "cik": "0000066740",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066740.json",
+      "sha256": "f386e2155c94359b4e3f3a688c4b1d008d8082be0f87279cea40c15d6a04d209",
+      "bytes": 5302901,
+      "observations": 305,
+      "accessions": 12,
+      "projectionSha256": "e7f596cd32504c25b4c6ad1ab65f703dd5bf8dca9d26fc065418ca6cefdefd30"
+    },
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+      "bytes": 3859564,
+      "observations": 297,
+      "accessions": 12,
+      "projectionSha256": "8b6da5f956f8887cc0d4de426b8e911e5ca26e0e22d1946587796e441fa25476"
+    },
+    {
+      "ticker": "TSLA",
+      "cik": "0001318605",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
+      "bytes": 3700279,
+      "observations": 322,
+      "accessions": 12,
+      "projectionSha256": "fa5ed6d09dc91248f826b0891c73c53bb0be43e8b11d8fb3ca21c19130a96d12"
+    },
+    {
+      "ticker": "AMZN",
+      "cik": "0001018724",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+      "bytes": 4554378,
+      "observations": 198,
+      "accessions": 12,
+      "projectionSha256": "49753a6958b45f2db8dd32ca2e8014730939564cc229606ad7b7984ea151c83b"
+    },
+    {
+      "ticker": "MSFT",
+      "cik": "0000789019",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "bytes": 4938072,
+      "observations": 285,
+      "accessions": 12,
+      "projectionSha256": "4b9e746339d3c67b407a434aa362f8777ffea3a7d17002d55dc8126ad96808df"
+    },
+    {
+      "ticker": "GOOGL",
+      "cik": "0001652044",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "bytes": 3251685,
+      "observations": 237,
+      "accessions": 11,
+      "projectionSha256": "a9faf52c0b0bfa58daa174bac470f190eadd54a5b19c53a4cf364d63f5661df4"
+    },
+    {
+      "ticker": "NVDA",
+      "cik": "0001045810",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+      "bytes": 4146627,
+      "observations": 303,
+      "accessions": 12,
+      "projectionSha256": "b45b98d877e9aff0140958752cc8b6e5d6eb8c65b49177fbcd004c5a1102acd8"
+    }
+  ]
+}

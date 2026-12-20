@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FY 2024 Form 10-K",
+      "available": "2024-07-30T20:06:22Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "locator": "Note 19 · Segment information · p. 92",
+      "sha256": "53f7860b87305ae51941f4ca9cf208a3b54f45744575b264e898c8a84fda17e4"
+    },
+    {
+      "id": "S2",
+      "title": "FY 2025 Form 10-K",
+      "available": "2025-07-30T20:11:40Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "locator": "Note 18 · Segment information · p. 84 and Note 1 · Recast",
+      "sha256": "1417d04499ecf8c00776d33c5e017550240c0e6c7c48383f7c31c334a1c894f0"
+    },
+    {
+      "id": "S3",
+      "title": "FY 2024 recast · Form 8-K, Exhibit 99.1",
+      "available": "2024-12-03T21:00:37Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-ex99_1.htm",
+      "locator": "Note 19 · Segment information · p. 60",
+      "sha256": "ed494d39656a9a22d03adccd1c53fdb1a483eaa7edbad49d67dcf00933bf0e82"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Intelligent Cloud",
+      "income": [
+        49584,
+        37813,
+        44589
+      ],
+      "revenue": [
+        105362,
+        87464,
+        106265
+      ]
+    },
+    {
+      "label": "Productivity and Business Processes",
+      "income": [
+        40540,
+        59661,
+        69773
+      ],
+      "revenue": [
+        77728,
+        106820,
+        120810
+      ]
+    },
+    {
+      "label": "More Personal Computing",
+      "income": [
+        19309,
+        11959,
+        14166
+      ],
+      "revenue": [
+        62032,
+        50838,
+        54649
+      ]
+    },
+    {
+      "label": "Total",
+      "income": [
+        109433,
+        109433,
+        128528
+      ],
+      "revenue": [
+        245122,
+        245122,
+        281724
+      ]
+    }
+  ]
+}

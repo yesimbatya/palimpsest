@@ -1,0 +1,960 @@
+/* Annual screen, separate from historical replay and the personal journal. */
+nav .fsNav {
+  background: #f0f5ff;
+  color: #153771;
+  border: 1px solid #fff;
+  font-weight: 700;
+  padding: 7px 12px;
+  white-space: nowrap;
+}
+nav .fsNav svg {
+  color: #264da4;
+}
+nav .fsNav:hover {
+  background: #d8e5ff;
+}
+.fsRoot {
+  max-width: 1440px;
+  padding: 34px clamp(24px, 5.2vw, 82px) 18px;
+  min-height: calc(100svh - 134px);
+  --copper: #a24c1d;
+  --teal: #0c6861;
+  --gray: #f4f6fa;
+  --slate: #465977;
+}
+.fsRoot.drag {
+  outline: 3px dashed var(--blue);
+  outline-offset: -10px;
+  background: #f9fcff;
+}
+.fsTop,
+.fsButtons,
+.fsFlex,
+.fsFilter,
+.fsStats,
+.fsGridHead,
+.fsLegend,
+.fsLegend span,
+.fsSourceLine,
+.fsSourceLinks,
+.fsFoot,
+.fsFoot span,
+.fsContext,
+.fsError,
+.fsTotals,
+.fsMath div,
+.fsControls label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fsTop,
+.fsFlex,
+.fsContext,
+.fsGridHead,
+.fsFoot,
+.fsError {
+  justify-content: space-between;
+}
+.fsTop {
+  margin-bottom: 26px;
+  align-items: center;
+}
+.fsKicker,
+.fsTag,
+.fsUnit {
+  font: 12px/1.5 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: #47618d;
+}
+.fsTop h1,
+.fsThesis h1 {
+  font: normal 44px/1.18 var(--serif);
+  letter-spacing: -0.055em;
+  margin: 6px 0 8px;
+  overflow-wrap: anywhere;
+}
+.fsTop p,
+.fsThesis p {
+  font-size: 16px;
+}
+.fsRoot :is(h1, section):focus {
+  outline: none;
+}
+.fsButtons {
+  flex-wrap: wrap;
+  flex: none;
+}
+.fsButtons button {
+  min-height: 42px;
+}
+.fsLayout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(22px, 3.6vw, 64px);
+  align-items: start;
+}
+.fsMap {
+  min-width: 0;
+  padding-top: 2px;
+}
+.fsFilter {
+  width: fit-content;
+  background: var(--gray);
+  border-radius: 9px;
+  padding: 4px;
+  gap: 2px;
+}
+.fsFilter button {
+  font-size: 13px;
+  color: #4a5d77;
+  padding: 7px 13px;
+  min-height: 35px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.fsFilter button[aria-pressed="true"] {
+  color: #172f59;
+  background: white;
+  border-color: #dbe1ec;
+  box-shadow: 0 1px 3px #0d225019;
+}
+.fsFilter button:hover {
+  color: var(--blue);
+}
+.fsStats {
+  padding: 19px 0 23px;
+  gap: 0;
+}
+.fsStats > div {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 0 5%;
+  border-left: 1px solid var(--line);
+}
+.fsStats > div:first-child {
+  padding-left: 0;
+  border: 0;
+}
+.fsStats > div:last-child {
+  padding-right: 0;
+}
+.fsStats span,
+.fsNumbers span,
+.fsContext span,
+.fsHint {
+  color: var(--sub);
+  font-size: 13px;
+}
+.fsStats b {
+  font: normal 28px/1.2 var(--mono);
+  letter-spacing: -0.07em;
+}
+.fsStats > div:nth-child(2) b {
+  color: #9a4d20;
+}
+.fsStats > div:last-child b {
+  color: var(--blue);
+}
+.fsGridHead {
+  border-top: 1px solid var(--line);
+  padding: 18px 0 9px;
+}
+.fsGridHead h2 {
+  font-size: 17px;
+  letter-spacing: -0.03em;
+}
+.fsScroll {
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 4px;
+}
+.fsMatrix {
+  display: grid;
+  align-items: stretch;
+  gap: 5px 5px;
+  text-align: center;
+}
+.fsGridRow {
+  display: contents;
+}
+.fsYear,
+.fsGridRow > span:first-child {
+  font: 12px/1.55 var(--mono);
+  color: var(--sub);
+}
+.fsGridRow > span:first-child {
+  color: var(--slate);
+  text-align: left;
+  align-self: center;
+  font-size: 13px;
+}
+.fsGridRow > span.chosen:first-child {
+  color: var(--blue);
+  font-weight: bold;
+}
+.fsGridRow button,
+.noData {
+  border-radius: 5px;
+  min-height: 25px;
+  height: clamp(25px, 2vw, 30px);
+  padding: 0;
+  background: #ecf0f6;
+  color: var(--blue);
+  font: 13px var(--mono);
+  transition: box-shadow 0.16s;
+}
+.fsGridRow .noData {
+  background: none;
+  display: grid;
+  place-items: center;
+  color: #a3afc3;
+}
+.fsDot {
+  display: block;
+  border-radius: 50%;
+  width: 3px;
+  height: 3px;
+  background: #a7b6cc;
+}
+.fsGridRow .changed,
+.fsLegend .changed {
+  background: #f5d9bc;
+  color: #773b0f;
+}
+.fsGridRow .flipped,
+.fsLegend .flipped {
+  background: #305cd2;
+  color: white;
+}
+.fsGridRow button[aria-pressed="true"] {
+  box-shadow:
+    0 0 0 1.5px white,
+    0 0 0 3px #142541;
+}
+.fsGridRow button:hover {
+  box-shadow: 0 0 0 2px #648af4;
+}
+.fsGridRow button:focus-visible {
+  outline-offset: 0;
+}
+.fsLegend {
+  flex-wrap: wrap;
+  gap: 7px 18px;
+  padding: 13px 0 5px;
+}
+.fsLegend span {
+  font-size: 12px;
+  gap: 6px;
+  color: #475670;
+}
+.fsLegend i {
+  width: 13px;
+  height: 12px;
+  border-radius: 3px;
+  background: #e6ebf4;
+}
+.fsHint {
+  display: block;
+  margin: 2px 0 17px;
+}
+.fsInspector {
+  min-width: 0;
+  border: 1px solid #d4deeb;
+  box-shadow: 0 7px 24px #18335009;
+  border-radius: 15px;
+  padding: clamp(20px, 2.2vw, 34px);
+  scroll-margin-top: 10px;
+}
+.fsTag {
+  color: var(--blue);
+  font-weight: bold;
+}
+.fsTag span {
+  color: #9eabc5;
+  margin: 0 5px;
+}
+.fsUnit {
+  text-transform: none;
+  letter-spacing: normal;
+}
+.fsInspector h2 {
+  font: normal clamp(26px, 2.35vw, 34px) / 1.22 var(--serif);
+  letter-spacing: -0.052em;
+  margin: 10px 0 14px;
+  overflow-wrap: anywhere;
+}
+.fsInspector select {
+  font-size: 14px;
+  font-weight: 700;
+  border-color: #d8e0eb;
+  margin: 0;
+  padding: 10px;
+  background: #f9fbfe;
+  text-overflow: ellipsis;
+}
+.fsGrowthWrap {
+  margin-top: 20px;
+}
+.fsContext {
+  font-size: 13px;
+  color: var(--slate);
+  margin-bottom: 4px;
+}
+.fsGrowth > div {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 96px minmax(30px, 1fr) minmax(78px, auto);
+  gap: 10px;
+  font-size: 13px;
+  min-height: 43px;
+}
+.fsTrack {
+  position: relative;
+}
+.fsTrack::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 44px;
+  top: -22px;
+  border-left: 1px solid #a5b4cc;
+}
+.fsTrack::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  border-top: 1px dashed #e1e6ef;
+}
+.fsTrack i {
+  position: absolute;
+  height: 14px;
+  top: -7px;
+  border-radius: 2px;
+  background: #d58745;
+  z-index: 1;
+}
+.fsGrowth > div:nth-child(2) i {
+  background: #305cd2;
+}
+.fsGrowth b {
+  font: 16px var(--mono);
+  color: var(--copper);
+  text-align: right;
+  letter-spacing: -0.06em;
+  overflow-wrap: anywhere;
+  max-width: 125px;
+}
+.fsGrowth > div:nth-child(2) b {
+  color: #234fbf;
+}
+.fsNumbers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: #f4f7fc;
+  border-radius: 9px;
+  padding: 14px 8px;
+  margin: 12px 0 16px;
+}
+.fsNumbers div {
+  text-align: center;
+  border-right: 1px solid #dce4f0;
+}
+.fsNumbers div:last-child {
+  border: none;
+}
+.fsNumbers strong {
+  display: block;
+  font: normal clamp(14px, 1.3vw, 19px) / 1.4 var(--mono);
+  letter-spacing: -0.06em;
+  margin: 2px auto;
+  overflow-wrap: anywhere;
+}
+.fsNumbers small {
+  font-size: 11.5px;
+}
+.fsExplain {
+  margin-bottom: 16px;
+}
+.fsExplain p,
+.fsGuide p,
+.fsEmpty p {
+  font-size: 14.5px;
+}
+.fsExplain .solid {
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px 14px;
+}
+.fsExplain .solid svg {
+  margin-left: auto;
+}
+.fsDisclosure {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.fsDisclosure summary {
+  cursor: pointer;
+  font-size: 13.5px;
+  color: var(--ink);
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+.fsDisclosure summary::-webkit-details-marker {
+  display: none;
+}
+.fsDisclosure summary svg {
+  width: 15px;
+}
+.fsDisclosure[open] svg {
+  transform: rotate(90deg);
+}
+.fsDisclosure p,
+.fsDisclosure a {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  margin: 9px 0 1px;
+}
+.fsDisclosure a svg {
+  transform: none;
+}
+.fsSourceLine {
+  font-size: 12.5px;
+  color: var(--sub);
+  border-top: 1px solid var(--line);
+  padding: 15px 0 9px;
+  gap: 6px;
+}
+.fsSourceLine svg {
+  color: var(--teal);
+}
+.fsSourceLinks {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.fsSourceLinks a,
+.fsSourceLinks button {
+  gap: 3px;
+  font-size: 13px;
+}
+.fsSourceLinks a svg,
+.fsSourceLinks button svg {
+  width: 14px;
+  height: 14px;
+}
+.fsSourceLinks button {
+  margin-left: auto;
+}
+.fsFoot {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin: 17px 0;
+  color: var(--sub);
+  font-size: 13px;
+}
+.fsFoot span {
+  gap: 6px;
+}
+.fsFoot svg {
+  width: 14px;
+}
+.fsError,
+.fsGuide,
+.fsEmpty {
+  border: 1px solid #d4deeb;
+  background: var(--gray);
+  margin: 15px 0 22px;
+  padding: 18px 20px;
+  border-radius: 9px;
+}
+.fsError {
+  background: #fff5ed;
+  color: #893d14;
+  border-color: #efc8a5;
+}
+.fsGuide p,
+.fsEmpty p {
+  margin-top: 8px;
+}
+.fsBack {
+  display: none;
+}
+.fsThesis {
+  max-width: 1070px;
+  margin: auto;
+}
+.fsThesis .fsKicker {
+  margin-top: 26px;
+}
+.fsThesis .fsLead {
+  max-width: 87ch;
+  margin-bottom: 25px;
+}
+.fsPaper {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 4.5%;
+  padding: 25px 0;
+  border-block: 1px solid var(--line);
+}
+.fsLeftNote h2,
+.fsJudgment h2 {
+  font: normal 25px/1.4 var(--serif);
+  letter-spacing: -0.04em;
+}
+.fsLeftNote p,
+.fsJudgment p {
+  margin: 9px 0;
+  color: #314058;
+}
+.fsControls {
+  display: grid;
+  gap: 3px;
+  margin: 17px 0;
+}
+.fsControls label {
+  color: #183a78;
+  font-size: 15px;
+  cursor: pointer;
+  background: #f2f6ff;
+  padding: 10px;
+  border-radius: 6px;
+  gap: 8px;
+}
+.fsControls small {
+  margin-left: auto;
+}
+.fsControls input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+.fsBridge {
+  align-self: start;
+  background: #f6f8fc;
+  padding: 27px;
+  border-radius: 12px;
+}
+.fsBridge p,
+.fsMath,
+.fsTotals {
+  font-size: 14px;
+}
+.fsTotals {
+  margin: 20px 0 26px;
+}
+.fsTotals > div {
+  flex: 1 1 50%;
+  display: grid;
+  gap: 5px;
+  color: var(--slate);
+}
+.fsTotals strong {
+  font: normal 32px/1.25 var(--mono);
+  color: #204db7;
+  letter-spacing: -0.06em;
+}
+.fsTotals .down {
+  color: #a24c1d;
+}
+.fsMath > div {
+  border-top: 1px solid #dae2ed;
+  padding: 9px 0;
+  font-size: 14px;
+  line-height: 1.25;
+  gap: 6px;
+}
+.fsMath span {
+  flex: 1;
+}
+.fsMath b {
+  font: normal 14px var(--mono);
+  min-width: 80px;
+  text-align: right;
+}
+.fsMath > div:last-child,
+.fsMath > div:last-child b {
+  font-weight: bold;
+}
+.fsJudgment {
+  padding: 24px 0 15px;
+  max-width: 90ch;
+}
+.fsRefs {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  color: var(--sub);
+  font-size: 14px;
+}
+.fsRefs div {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 8px 0;
+}
+.fsRefs a {
+  min-width: 148px;
+}
+@media (max-width: 1120px) {
+  nav {
+    gap: 6px;
+  }
+  .brand span {
+    display: none;
+  }
+  .fsRoot {
+    padding-inline: 28px;
+  }
+  .fsSourceLinks {
+    gap: 9px;
+  }
+}
+@media (max-width: 1009px) {
+  .fsLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .fsRoot {
+    max-width: 760px;
+  }
+  .fsInspector {
+    padding: 25px;
+  }
+  .fsBack {
+    display: flex;
+    margin-top: 15px;
+  }
+  .fsTop {
+    align-items: start;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .fsStats > div {
+    padding: 0 4%;
+  }
+  .fsGridRow button {
+    height: 32px;
+  }
+  .fsPaper {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (max-width: 895px) {
+  nav button {
+    padding-inline: 7px;
+  }
+  nav b {
+    display: none;
+  }
+  nav {
+    gap: 3px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+  .brand svg {
+    width: 26px;
+  }
+}
+@media (max-width: 805px) {
+  nav button:not(.fsNav) span {
+    display: none;
+  }
+  .fsRoot {
+    padding-inline: 22px;
+  }
+}
+@media (max-width: 590px) {
+  header .top:has(.fsNav) {
+    height: auto;
+    display: grid;
+    padding: 10px 16px 8px;
+    gap: 8px;
+  }
+  header .top:has(.fsNav) .brand {
+    font-size: 22px;
+  }
+  header .top:has(.fsNav) nav {
+    width: calc(100vw - 32px);
+    justify-content: space-between;
+  }
+  nav .fsNav {
+    font-size: 13px;
+    gap: 5px;
+    padding: 4px 8px;
+  }
+  nav .fsNav span {
+    display: inline;
+  }
+  .fsRoot {
+    padding: 20px 15px;
+  }
+  .fsTop {
+    margin-bottom: 18px;
+  }
+  .fsTop h1,
+  .fsThesis h1 {
+    font-size: 33px;
+  }
+  .fsTop p,
+  .fsThesis p {
+    font-size: 15px;
+  }
+  .fsButtons {
+    gap: 7px;
+  }
+  .fsButtons button {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+  .fsFilter {
+    width: 100%;
+    padding: 3px;
+  }
+  .fsFilter button {
+    padding: 5px 3px;
+    flex: 1 1 auto;
+    font-size: 12.5px;
+  }
+  .fsStats {
+    padding: 15px 0;
+  }
+  .fsStats > div {
+    flex-direction: column;
+    gap: 1px;
+    flex: 1;
+  }
+  .fsStats span,
+  .fsGridHead small,
+  .fsLegend span {
+    font-size: 12px;
+  }
+  .fsGridHead h2 {
+    font-size: 15px;
+  }
+  .fsGridHead {
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 12px;
+  }
+  .fsStats b {
+    font-size: 24px;
+  }
+  .fsMatrix {
+    gap: 4px;
+    grid-template-columns: 48px repeat(var(--ny), minmax(25px, 1fr)) !important;
+  }
+  .fsGridRow > span:first-child,
+  .fsYear {
+    font-size: 11px;
+  }
+  .fsGridRow > span:first-child {
+    position: sticky;
+    left: 0;
+    background: white;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+    box-shadow: 3px 0 0 white;
+  }
+  .fsLegend {
+    gap: 6px 10px;
+    flex-wrap: wrap;
+  }
+  .fsLegend i {
+    width: 10px;
+    height: 10px;
+  }
+  .fsHint {
+    font-size: 12px;
+  }
+  .fsInspector,
+  .fsBridge {
+    padding: 16px;
+  }
+  .fsGrowth > div {
+    grid-template-columns: 80px minmax(20px, 1fr) auto;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .fsGrowth b {
+    font-size: 14px;
+    min-width: 65px;
+  }
+  .fsNumbers {
+    padding: 10px 2px;
+  }
+  .fsNumbers span {
+    font-size: 11.5px;
+  }
+  .fsNumbers small {
+    font-size: 10.5px;
+  }
+  .fsNumbers strong {
+    font-size: 13.5px;
+  }
+  .fsFoot {
+    font-size: 11px;
+    flex-wrap: wrap;
+  }
+  .fsExplain .solid,
+  .fsDisclosure summary {
+    font-size: 13px;
+  }
+  .fsSourceLinks button {
+    margin: 0;
+  }
+  .fsMath b {
+    font-size: 12px;
+    min-width: 57px;
+  }
+  .fsMath > div {
+    font-size: 12px;
+  }
+  .fsTotals strong {
+    font-size: 23px;
+  }
+  .fsControls label {
+    font-size: 13px;
+  }
+  .fsControls small {
+    font-size: 12px;
+  }
+  .fsThesis .fsFlex button {
+    font-size: 13px;
+    padding: 7px;
+  }
+  .fsKicker {
+    font-size: 11px;
+    letter-spacing: 0.01em;
+  }
+  .fsRefs div {
+    flex-direction: column;
+    gap: 1px;
+  }
+  .fsSourceLinks {
+    flex-wrap: wrap;
+  }
+}
+.fsMath .fsMathHead,
+.fsMath .fsMathHead b {
+  font: 12px Desk;
+  color: var(--sub);
+}
+.fsUnit {
+  flex: none;
+}
+.fsJump {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--sub);
+  font-size: 12.5px;
+}
+.fsJump button {
+  color: #2754b3;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #eef4ff;
+}
+.fsJump button:hover {
+  background: #dbe7ff;
+}
+.fsJump svg {
+  width: 16px;
+  height: 16px;
+}
+.fsInspector h2 {
+  min-width: 0;
+}
+.fsSourceLinks a {
+  min-height: 24px;
+}
+.fsGridRow button.flipped {
+  background: linear-gradient(140deg, #305cd2 70%, #244aaf 70%);
+}
+.fsMap .fsDisclosure a {
+  width: fit-content;
+  max-width: 100%;
+}
+.fsMap .fsDisclosure[open] a svg {
+  transform: none;
+}
+.fsInspector h2 {
+  margin-top: 12px;
+}
+@media (max-width: 430px) {
+  .fsJump {
+    gap: 4px;
+    font-size: 11px;
+  }
+  .fsTag {
+    font-size: 11px;
+  }
+  .fsTag span {
+    margin-inline: 0;
+  }
+  .fsInspector .fsFlex {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .fsUnit {
+    font-size: 11px;
+  }
+  .fsInspector h2 {
+    font-size: 23px;
+  }
+  .fsMatrix {
+    column-gap: 4px;
+  }
+  .fsLegend span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 380px) {
+  .fsJump button {
+    width: 26px;
+    height: 26px;
+  }
+  .fsTag {
+    font-size: 10px;
+  }
+  .fsFilter button {
+    font-size: 11.5px;
+  }
+}
+/* Keep the row-label gutter opaque when a small screen scrolls across years. */
+@media (max-width: 590px) {
+  .fsMatrix > span:first-child,
+  .fsGridRow > span:first-child {
+    position: sticky;
+    left: 0;
+    background: white;
+    box-shadow:
+      4px 0 white,
+      -4px 0 white;
+    z-index: 2;
+  }
+  .fsStats {
+    align-items: flex-start;
+  }
+  .fsStats > div {
+    padding-inline: 3%;
+  }
+  .fsStats > div:last-child {
+    flex-grow: 1.25;
+  }
+}

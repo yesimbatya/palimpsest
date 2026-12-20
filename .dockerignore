@@ -1,0 +1,13 @@
+**
+!requirements*.txt
+!engine
+!engine/*.py
+!manage.py
+!docs
+!docs/model
+!docs/model/*
+!data
+!data/*
+!web
+!web/out
+!web/out/**

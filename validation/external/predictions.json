@@ -1,0 +1,196 @@
+[
+  {
+    "ticker": "BAX",
+    "year": 2024,
+    "rows": [
+      {
+        "cik": "0000010456",
+        "ticker": "BAX",
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "next_start": "2024-01-01",
+        "next_end": "2024-12-31",
+        "accn": "0001628280-24-003932",
+        "filed": "2024-02-08",
+        "next_accn": "0001628280-25-007201",
+        "next_filed": "2025-02-21",
+        "original": "14813000000",
+        "prior": "10360000000",
+        "current": "10636000000",
+        "mixed": "\u221228.20%",
+        "revised": "+2.66%",
+        "changed": true,
+        "reversal": true
+      }
+    ]
+  },
+  {
+    "ticker": "DHR",
+    "year": 2023,
+    "rows": [
+      {
+        "cik": "0000313616",
+        "ticker": "DHR",
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "next_start": "2023-01-01",
+        "next_end": "2023-12-31",
+        "accn": "0000313616-23-000087",
+        "filed": "2023-02-22",
+        "next_accn": "0000313616-24-000052",
+        "next_filed": "2024-02-21",
+        "original": "31471000000",
+        "prior": "26643000000",
+        "current": "23890000000",
+        "mixed": "\u221224.09%",
+        "revised": "\u221210.33%",
+        "changed": true,
+        "reversal": false
+      }
+    ]
+  },
+  {
+    "ticker": "BDX",
+    "year": 2022,
+    "rows": [
+      {
+        "cik": "0000010795",
+        "ticker": "BDX",
+        "concept": "Revenues",
+        "unit": "USD",
+        "start": "2020-10-01",
+        "end": "2021-09-30",
+        "next_start": "2021-10-01",
+        "next_end": "2022-09-30",
+        "accn": "0000010795-21-000091",
+        "filed": "2021-11-24",
+        "next_accn": "0001628280-22-030686",
+        "next_filed": "2022-11-22",
+        "original": "20248000000",
+        "prior": "19131000000",
+        "current": "18870000000",
+        "mixed": "\u22126.81%",
+        "revised": "\u22121.36%",
+        "changed": true,
+        "reversal": false
+      }
+    ]
+  },
+  {
+    "ticker": "RTX",
+    "year": 2020,
+    "rows": [
+      {
+        "cik": "0000101829",
+        "ticker": "RTX",
+        "concept": "Revenues",
+        "unit": "USD",
+        "start": "2019-01-01",
+        "end": "2019-12-31",
+        "next_start": "2020-01-01",
+        "next_end": "2020-12-31",
+        "accn": "0000101829-20-000013",
+        "filed": "2020-02-06",
+        "next_accn": "0000101829-21-000008",
+        "next_filed": "2021-02-08",
+        "original": "77046000000",
+        "prior": "45349000000",
+        "current": "56587000000",
+        "mixed": "\u221226.55%",
+        "revised": "+24.78%",
+        "changed": true,
+        "reversal": true
+      }
+    ]
+  },
+  {
+    "ticker": "DD",
+    "year": 2025,
+    "rows": [
+      {
+        "cik": "0001666700",
+        "ticker": "DD",
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "next_start": "2025-01-01",
+        "next_end": "2025-12-31",
+        "accn": "0001666700-25-000005",
+        "filed": "2025-02-14",
+        "next_accn": "0001666700-26-000013",
+        "next_filed": "2026-02-17",
+        "original": "12386000000",
+        "prior": "6719000000",
+        "current": "6849000000",
+        "mixed": "\u221244.70%",
+        "revised": "+1.93%",
+        "changed": true,
+        "reversal": true
+      }
+    ]
+  },
+  {
+    "ticker": "K",
+    "year": 2023,
+    "rows": [
+      {
+        "cik": "0000055067",
+        "ticker": "K",
+        "concept": "Revenues",
+        "unit": "USD",
+        "start": "2022-01-02",
+        "end": "2022-12-31",
+        "next_start": "2023-01-01",
+        "next_end": "2023-12-30",
+        "accn": "0001628280-23-004299",
+        "filed": "2023-02-21",
+        "next_accn": "0001628280-24-005583",
+        "next_filed": "2024-02-20",
+        "original": "15315000000",
+        "prior": "12653000000",
+        "current": "13122000000",
+        "mixed": "\u221214.32%",
+        "revised": "+3.71%",
+        "changed": true,
+        "reversal": true
+      }
+    ]
+  },
+  {
+    "ticker": "DOV",
+    "year": 2018,
+    "rows": []
+  },
+  {
+    "ticker": "FBIN",
+    "year": 2022,
+    "rows": [
+      {
+        "cik": "0001519751",
+        "ticker": "FBIN",
+        "concept": "Revenues",
+        "unit": "USD",
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "next_start": "2022-01-01",
+        "next_end": "2022-12-31",
+        "accn": "0000950170-22-002294",
+        "filed": "2022-02-28",
+        "next_accn": "0000950170-23-005127",
+        "next_filed": "2023-02-28",
+        "original": "7656100000",
+        "prior": "4801100000",
+        "current": "4723000000",
+        "mixed": "\u221238.31%",
+        "revised": "\u22121.63%",
+        "changed": true,
+        "reversal": false
+      }
+    ]
+  }
+]

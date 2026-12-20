@@ -1,0 +1,15 @@
+.venv/
+.env*
+__pycache__/
+node_modules/
+*.sqlite*
+*.tsbuildinfo
+.next/
+web/cases.json
+.ruff_cache/
+private/
+*.gguf
+web/annual.json
+web/checks.json
+
+web/out/

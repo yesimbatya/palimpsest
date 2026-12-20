@@ -1,0 +1,812 @@
+/* Independent table comparison and source annex */
+.wbNav {
+  background: #263f61;
+  border: 1px solid #476081;
+  min-height: 37px !important;
+  border-radius: 7px;
+  padding: 6px 13px;
+  white-space: nowrap;
+}
+.wbNav:hover {
+  background: #36547e;
+}
+.wbPromo {
+  margin: 24px 2px 15px;
+  background: white;
+  border: 1px solid #d1dced;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 6px 9px;
+  text-align: left;
+  padding: 13px;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #244fa5;
+}
+.wbPromo:hover {
+  border-color: #7897d4;
+}
+.wbPromo small {
+  grid-column: 1/-1;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.msftMark {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  background:
+    linear-gradient(#ee5b34, #ee5b34) left top,
+    linear-gradient(#78aa36, #78aa36) right top,
+    linear-gradient(#2f99d6, #2f99d6) left bottom,
+    linear-gradient(#edb323, #edb323) right bottom;
+  background-size: 46% 46%;
+  background-repeat: no-repeat;
+}
+.wbPage {
+  max-width: 1260px;
+  padding: 26px clamp(24px, 6vw, 74px) 44px;
+  min-height: calc(100svh - 145px);
+}
+.wbBody:focus {
+  outline: none;
+}
+.wbToolbar,
+.wbToolbar > div,
+.wbIndic,
+.wbIndic > span,
+.wbBottom,
+.wbTabs,
+.wbHints,
+.wbBottom .sub,
+.wbSum,
+.wbCheck {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.wbToolbar,
+.wbIndic {
+  justify-content: space-between;
+}
+.wbToolbar {
+  margin-bottom: 22px;
+}
+.wbTabs {
+  gap: 22px;
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 24px;
+}
+.wbTabs button {
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  color: var(--sub);
+  padding-bottom: 10px;
+}
+.wbTabs button[aria-pressed="true"] {
+  color: #2149ad;
+  border-color: var(--blue);
+}
+.wbIndic {
+  margin: 22px 0 12px;
+  font-weight: 700;
+}
+.wbIndic small {
+  font-weight: 400;
+  border-left: 1px solid var(--line);
+  padding-left: 13px;
+}
+.wbSummary {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.wbCard,
+.wbContext,
+.wbProof,
+.annex {
+  padding: 21px 24px;
+  border-radius: 13px;
+  background: white;
+  border: 1px solid #d5deea;
+  min-width: 0;
+}
+.wbCard,
+.wbSheet,
+.wbContext {
+  box-shadow: 0 3px 12px #21365a06;
+}
+.wbCardTop {
+  gap: 12px;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.wbCardTop b {
+  font-size: 18px;
+  letter-spacing: -0.035em;
+}
+.wbTag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e9effc;
+  color: #254790;
+}
+.wbTag.flip {
+  color: #834313;
+  background: #ffefda;
+}
+.wbChart {
+  margin: 14px 0 0;
+}
+.wbBar {
+  display: grid;
+  grid-template-columns: minmax(126px, auto) minmax(40px, 1fr) minmax(
+      94px,
+      auto
+    );
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.wbBar > div:first-child {
+  overflow-wrap: anywhere;
+  max-width: 154px;
+  min-width: 0;
+}
+.wbBar small {
+  font-size: 12px;
+  font-family: var(--mono);
+  display: block;
+  margin-top: 2px;
+}
+.wbBar strong {
+  font-size: 23px;
+  text-align: right;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  max-width: 138px;
+}
+.wbBar.b0 strong {
+  color: #994e16;
+}
+.wbBar.b1 strong {
+  color: #2455c5;
+}
+.wbTrack {
+  position: relative;
+  height: 62px;
+  border-left: 1px dashed #dce2ec;
+  border-right: 1px dashed #dce2ec;
+  background: linear-gradient(
+    to right,
+    transparent calc(50% - 0.5px),
+    #aab8cb calc(50% - 0.5px),
+    #aab8cb calc(50% + 0.5px),
+    transparent calc(50% + 0.5px)
+  );
+}
+.wbTrack i {
+  position: absolute;
+  top: calc(50% - 9px);
+  height: 18px;
+  background: #2e5fce;
+  border-radius: 0 3px 3px 0;
+}
+.wbBar.b0 i {
+  background: repeating-linear-gradient(-45deg, #ce803d 0 5px, #e59e62 5px 7px);
+  border-radius: 3px;
+}
+.wbContext {
+  background: #f4f7fc;
+  border-color: #dce5f2;
+}
+.wbContext h3 {
+  font-size: 24px;
+}
+.wbContext p,
+.wbProof p,
+.annex p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+.wbContext summary,
+.wbHints summary,
+.annex summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: #244fa5;
+  font-weight: bold;
+}
+.wbMono {
+  font: 13px/1.8 var(--mono);
+}
+.wbSources {
+  display: grid;
+  gap: 9px;
+  margin-top: 14px;
+}
+.wbSources a {
+  background: white;
+  color: var(--blue);
+  border: 1px solid #dce2eb;
+  border-radius: 9px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  padding: 11px 14px;
+  font-size: 14px;
+}
+.wbSources a:hover {
+  border-color: #7897d4;
+}
+.wbSources small {
+  display: block;
+  margin-top: 3px;
+}
+.wbProof {
+  background: #f8faff;
+  margin: 10px 0 20px;
+}
+.wbSheet {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.wbGrid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 2.6fr repeat(3, 1.1fr) 1fr 1fr;
+  text-align: right;
+  align-items: center;
+  gap: 9px 10px;
+  padding: 14px 18px;
+  font-weight: 400;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.wbGrid > * {
+  min-width: 0;
+}
+.wbGrid > :first-child {
+  text-align: left;
+}
+.wbHead {
+  color: var(--sub);
+  background: var(--faint);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  padding-block: 12px;
+}
+.wbLine {
+  border-top: 1px solid #e2e7ee;
+  position: relative;
+}
+.wbLine > span {
+  font-family: var(--mono);
+  font-size: 13.5px;
+}
+.wbLine em {
+  grid-row: 2;
+  grid-column: 1/-1;
+  text-align: left;
+  font-size: 12px;
+  font-style: normal;
+  color: var(--sub);
+}
+.wbLine:hover {
+  background: #f7f9fd;
+}
+.wbLine[aria-pressed="true"] {
+  background: #eef3ff;
+  box-shadow: inset 3px 0 var(--blue);
+}
+.wbLine[aria-pressed="true"] b {
+  color: #204caf;
+}
+.wbLine:focus-visible {
+  outline-offset: -3px;
+}
+.wbLine small {
+  display: none;
+  font-family: Desk;
+}
+.wbMixed {
+  color: #955020;
+}
+.wbRevised {
+  color: #1c4db7;
+}
+.wbSum {
+  margin: 15px 0 8px;
+  font-size: 14px;
+  color: var(--sub);
+  gap: 7px;
+}
+.wbSum.balanced {
+  color: #156356;
+}
+.wbSum.mismatch,
+.wbSum.incomplete,
+.wbError {
+  color: #9a3d17;
+}
+.wbPage .sub {
+  margin-top: 7px;
+  line-height: 1.6;
+}
+.wbCheck {
+  font-size: 14px;
+  margin: 23px 0 18px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+.wbCheck input {
+  flex-shrink: 0;
+  height: 18px;
+  width: 18px;
+  margin: 2px 0 0;
+}
+.wbPaste {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 28px 0 11px;
+}
+.wbPaste label {
+  display: grid;
+  gap: 4px;
+  font-size: 16px;
+  min-width: 0;
+}
+.wbPaste span {
+  font-size: 14px;
+  color: var(--sub);
+}
+.wbPaste textarea {
+  margin-top: 9px;
+  resize: vertical;
+  min-height: 190px;
+  border: 1px solid #bccbdd;
+  border-radius: 9px;
+  background: #fafbfe;
+  font: 14px/1.75 var(--mono);
+  padding: 15px;
+  min-width: 0;
+  white-space: pre;
+  overflow: auto;
+  tab-size: 4;
+  width: 100%;
+}
+.wbHints {
+  flex-wrap: wrap;
+  gap: 17px;
+  align-items: flex-start;
+}
+.wbHints p {
+  font-size: 14px;
+  margin-top: 8px;
+  max-width: 75ch;
+}
+.wbHints .link,
+.wbHints summary {
+  font-size: 13px;
+  min-height: 24px;
+}
+.wbHints .link:disabled {
+  display: none;
+}
+.wbError {
+  background: #fff1e6;
+  border: 1px solid #ffd8bd;
+  padding: 12px 14px;
+  margin: 0 0 12px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.wbNotice {
+  color: #156356;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.wbBottom {
+  flex-wrap: wrap;
+}
+.wbBottom .sub {
+  margin: 0 0 0 auto;
+  gap: 7px;
+}
+.annex {
+  margin-top: 22px;
+  padding: 0;
+  border-color: #d5e0ef;
+}
+.annex summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 19px;
+  border-radius: 11px;
+  list-style: none;
+  font-size: 14px;
+}
+.annex summary::-webkit-details-marker {
+  display: none;
+}
+.annex summary:hover,
+.annex[open] summary {
+  background: #f5f8fd;
+}
+.annex summary svg:last-child {
+  margin-left: auto;
+}
+.annex[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.annex > div {
+  padding: 5px 19px 18px;
+}
+.annex .wbMono {
+  background: #f3f6fa;
+  padding: 10px 12px;
+  border-radius: 7px;
+}
+.annex a {
+  color: var(--blue);
+}
+.a11yOnly {
+  clip-path: inset(50%);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.reason {
+  margin-top: 14px;
+}
+.reason button {
+  font-size: 13px;
+}
+@media (max-width: 1020px) {
+  .wbSummary {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .wbBar strong {
+    font-size: 20px;
+  }
+  .wbCard,
+  .wbContext {
+    padding: 17px;
+  }
+  .wbGrid {
+    grid-template-columns: 1.75fr repeat(3, 1.12fr) 1fr 1fr;
+  }
+}
+@media (max-width: 840px) {
+  .wbSummary {
+    grid-template-columns: 1fr;
+  }
+  .wbPage {
+    padding: 22px;
+  }
+  .wbHead {
+    display: none;
+  }
+  .wbLine {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    text-align: left;
+    gap: 9px 6px;
+  }
+  .wbLine b {
+    grid-column: 1/-1;
+  }
+  .wbLine > span {
+    grid-column: span 2;
+  }
+  .wbLine > span:nth-child(n + 5) {
+    grid-column: span 3;
+  }
+  .wbLine small {
+    display: block;
+    font-size: 12px;
+  }
+  .wbLine em {
+    grid-row: auto;
+  }
+  .wbLine:first-child {
+    border: 0;
+  }
+  .wbBottom .sub {
+    margin: 8px 0 0;
+  }
+}
+@media (max-width: 730px) {
+  .wbNav {
+    padding: 6px 8px;
+  }
+  .wbNav span {
+    display: none;
+  }
+  .wbPaste {
+    grid-template-columns: 1fr;
+  }
+  .wbPaste textarea {
+    min-height: 110px;
+    height: 126px;
+  }
+  .wbIntro .headline p,
+  .wbPage .headline p {
+    font-size: 15px;
+  }
+  .wbBar strong {
+    max-width: 120px;
+  }
+}
+@media (max-width: 590px) {
+  .wbIndic {
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+  }
+  .wbIndic > span {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .wbIndic small {
+    width: 100%;
+    border: 0;
+    padding-left: 0;
+  }
+  .wbIndic button {
+    flex: none;
+    font-size: 13px;
+  }
+  .wbPage {
+    padding: 16px;
+  }
+  .wbToolbar {
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .wbToolbar > div {
+    gap: 7px;
+  }
+  .wbToolbar button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .wbToolbar > .link {
+    padding-inline: 0;
+  }
+  .wbTabs {
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .wbTabs button {
+    font-size: 13px;
+  }
+  .wbGrid {
+    padding: 12px;
+  }
+  .wbLine > span {
+    font-size: 13px;
+  }
+  .wbBar {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 5px 12px;
+    padding-top: 7px;
+  }
+  .wbTrack {
+    grid-column: 1/-1;
+    grid-row: 2;
+    height: 23px;
+  }
+  .wbTrack i {
+    height: 13px;
+    top: 5px;
+  }
+  .wbBar strong {
+    justify-self: end;
+  }
+  .wbChart {
+    margin: 5px 0 0;
+  }
+  .wbContext h3 {
+    font-size: 22px;
+  }
+  .wbCardTop b {
+    font-size: 16px;
+  }
+  .wbCheck {
+    margin-top: 13px;
+  }
+  .wbPaste {
+    margin-top: 15px;
+  }
+  .wbBar small,
+  .wbMono {
+    font-size: 11px;
+  }
+  .wbHints {
+    gap: 11px;
+  }
+  .wbCard,
+  .wbContext,
+  .wbProof {
+    padding: 14px;
+  }
+  .wbPromo {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .wbNav {
+    border-color: transparent;
+    background: none;
+    min-width: 28px;
+    padding: 3px !important;
+  }
+  .wbNav svg {
+    width: 17px;
+  }
+  nav {
+    gap: 1px;
+  }
+  nav button {
+    padding-inline: 5px;
+    min-width: 27px;
+  }
+  .brand {
+    font-size: 20px;
+    gap: 5px;
+  }
+  .brand svg {
+    width: 21px;
+  }
+}
+@media (max-width: 385px) {
+  .wbToolbar > div {
+    width: 100%;
+  }
+  .wbToolbar {
+    gap: 4px;
+  }
+  .wbToolbar > div button {
+    flex: 1;
+  }
+  .wbToolbar .link {
+    min-height: 28px;
+  }
+  .wbLine small {
+    font-size: 10.5px;
+  }
+  .wbLine > span {
+    font-size: 12px;
+  }
+  .wbPage {
+    padding-inline: 12px;
+  }
+  .wbTabs button {
+    font-size: 12px;
+  }
+  .wbTabs {
+    gap: 9px;
+  }
+  .wbNav {
+    min-width: 25px;
+  }
+  nav .replay {
+    padding-inline: 6px;
+  }
+  .wbGrid {
+    gap: 9px 4px;
+  }
+}
+.wbCaption {
+  color: var(--sub);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+}
+.wbCaption svg {
+  width: 15px;
+}
+.wbFocus {
+  scroll-margin-top: 20px;
+}
+.wbFocus:focus {
+  outline: 0;
+}
+.wbNotice:not(:empty) {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  padding: 10px 15px;
+  background: var(--navy);
+  color: white;
+  border-radius: 9px;
+  pointer-events: none;
+}
+.bridgeLine {
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  margin: 9px 0;
+  font-size: 13px;
+  background: white;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+.bridgeLine strong {
+  font-family: var(--mono);
+  font-weight: 400;
+}
+.wbContext .link {
+  font-size: 13px;
+}
+.wbSum:not(.balanced) {
+  margin: 0 0 15px;
+}
+@media (max-width: 590px) {
+  .wbCaption {
+    display: none;
+  }
+  .wbToolbar {
+    justify-content: flex-end;
+    margin: 0 0 18px;
+  }
+  .wbBar {
+    grid-template-columns: minmax(0, 1fr) minmax(75px, auto);
+  }
+  .wbBar strong {
+    max-width: 93px;
+  }
+  .wbBar small {
+    letter-spacing: -0.4px;
+  }
+  .wbBar > div:first-child {
+    max-width: none;
+  }
+  .wbContext .link {
+    font-size: 12px;
+  }
+}
+@media (max-width: 430px) {
+  .amounts .graph {
+    --start: 104px;
+    --end: 104px;
+  }
+  .amounts .dense .fact strong {
+    font-size: 15px;
+  }
+  .amounts .move {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 359px) {
+  .amounts .dense .fact strong,
+  .amounts .fact strong {
+    font-size: 13.5px;
+  }
+  .amounts .graph {
+    --start: 94px;
+    --end: 94px;
+  }
+  .amounts .move {
+    font-size: 11px;
+  }
+}

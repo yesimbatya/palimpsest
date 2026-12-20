@@ -1,0 +1,739 @@
+{
+  "scope": "MercadoLibre quarterly TPV, normalized excerpts only",
+  "review": "Two AI-assisted reviews agreed on all labels. No human adjudication.",
+  "caution": "Single issuer and one policy change. Overlapping intervals are dependent. Wilson limits descriptive only.",
+  "coverage": {
+    "complete_filing_families": {
+      "n": 12,
+      "d": 12,
+      "estimate": 1.0,
+      "wilson95": [
+        0.757506,
+        1
+      ]
+    },
+    "complete_excerpts": {
+      "n": 20,
+      "d": 20,
+      "estimate": 1.0,
+      "wilson95": [
+        0.838875,
+        1
+      ]
+    }
+  },
+  "errors": {},
+  "methods": {
+    "cross_filing": {
+      "counts": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "abstained": 5,
+        "accepted": 30,
+        "numeric": 30,
+        "citations": 30,
+        "pairs_recovered": 15
+      },
+      "metrics": {
+        "precision": {
+          "n": 5,
+          "d": 5,
+          "estimate": 1.0,
+          "wilson95": [
+            0.565518,
+            1
+          ]
+        },
+        "recall": {
+          "n": 5,
+          "d": 5,
+          "estimate": 1.0,
+          "wilson95": [
+            0.565518,
+            1
+          ]
+        },
+        "abstention": {
+          "n": 5,
+          "d": 15,
+          "estimate": 0.333333,
+          "wilson95": [
+            0.151763,
+            0.582865
+          ]
+        },
+        "value_coverage": {
+          "n": 30,
+          "d": 30,
+          "estimate": 1.0,
+          "wilson95": [
+            0.886487,
+            1.0
+          ]
+        },
+        "numeric_accuracy": {
+          "n": 30,
+          "d": 30,
+          "estimate": 1.0,
+          "wilson95": [
+            0.886487,
+            1.0
+          ]
+        },
+        "grounded_numeric_citations": {
+          "n": 30,
+          "d": 30,
+          "estimate": 1.0,
+          "wilson95": [
+            0.886487,
+            1.0
+          ]
+        },
+        "both_baselines_recovered": {
+          "n": 15,
+          "d": 15,
+          "estimate": 1.0,
+          "wilson95": [
+            0.796117,
+            1
+          ]
+        }
+      },
+      "comparisons": [
+        {
+          "left": "P2022Q1",
+          "right": "P2023Q1",
+          "period": "2022Q1",
+          "metric": "tpv",
+          "status": "unchanged",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            "25319",
+            "25319"
+          ],
+          "expected": [
+            "25319",
+            "25319"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2022Q2",
+          "right": "P2023Q2",
+          "period": "2022Q2",
+          "metric": "tpv",
+          "status": "unchanged",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            "30194",
+            "30194"
+          ],
+          "expected": [
+            "30194",
+            "30194"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2022H1",
+          "right": "P2023H1",
+          "period": "2022H1",
+          "metric": "tpv",
+          "status": "unchanged",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            "55513",
+            "55513"
+          ],
+          "expected": [
+            "55513",
+            "55513"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2022Q3",
+          "right": "P2023Q3",
+          "period": "2022Q3",
+          "metric": "tpv",
+          "status": "unchanged",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            "32170",
+            "32170"
+          ],
+          "expected": [
+            "32170",
+            "32170"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2022M9",
+          "right": "P2023M9",
+          "period": "2022M9",
+          "metric": "tpv",
+          "status": "unchanged",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            "87683",
+            "87683"
+          ],
+          "expected": [
+            "87683",
+            "87683"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2023Q1",
+          "right": "P2024Q1",
+          "period": "2023Q1",
+          "metric": "tpv",
+          "status": "definition",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            "36986",
+            "30270"
+          ],
+          "expected": [
+            "36986",
+            "30270"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2023Q2",
+          "right": "P2024Q2",
+          "period": "2023Q2",
+          "metric": "tpv",
+          "status": "definition",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            "42064",
+            "34169"
+          ],
+          "expected": [
+            "42064",
+            "34169"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2023H1",
+          "right": "P2024H1",
+          "period": "2023H1",
+          "metric": "tpv",
+          "status": "definition",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            "79051",
+            "64439"
+          ],
+          "expected": [
+            "79051",
+            "64439"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2023Q3",
+          "right": "P2024Q3",
+          "period": "2023Q3",
+          "metric": "tpv",
+          "status": "definition",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            "47256",
+            "37839"
+          ],
+          "expected": [
+            "47256",
+            "37839"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2023M9",
+          "right": "P2024M9",
+          "period": "2023M9",
+          "metric": "tpv",
+          "status": "definition",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            "126307",
+            "102278"
+          ],
+          "expected": [
+            "126307",
+            "102278"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2024Q1",
+          "right": "P2025Q1",
+          "period": "2024Q1",
+          "metric": "tpv",
+          "status": "incompatible",
+          "prediction": "abstain",
+          "expected_change": false,
+          "observed": [
+            "40727",
+            "40727"
+          ],
+          "expected": [
+            "40727",
+            "40727"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2024Q2",
+          "right": "P2025Q2",
+          "period": "2024Q2",
+          "metric": "tpv",
+          "status": "incompatible",
+          "prediction": "abstain",
+          "expected_change": false,
+          "observed": [
+            "46328",
+            "46328"
+          ],
+          "expected": [
+            "46328",
+            "46328"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2024H1",
+          "right": "P2025H1",
+          "period": "2024H1",
+          "metric": "tpv",
+          "status": "incompatible",
+          "prediction": "abstain",
+          "expected_change": false,
+          "observed": [
+            "87055",
+            "87055"
+          ],
+          "expected": [
+            "87055",
+            "87055"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2024Q3",
+          "right": "P2025Q3",
+          "period": "2024Q3",
+          "metric": "tpv",
+          "status": "incompatible",
+          "prediction": "abstain",
+          "expected_change": false,
+          "observed": [
+            "50691",
+            "50691"
+          ],
+          "expected": [
+            "50691",
+            "50691"
+          ],
+          "grounded_pair": true
+        },
+        {
+          "left": "P2024M9",
+          "right": "P2025M9",
+          "period": "2024M9",
+          "metric": "tpv",
+          "status": "incompatible",
+          "prediction": "abstain",
+          "expected_change": false,
+          "observed": [
+            "137746",
+            "137746"
+          ],
+          "expected": [
+            "137746",
+            "137746"
+          ],
+          "grounded_pair": true
+        }
+      ]
+    },
+    "latest_only": {
+      "counts": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "abstained": 0,
+        "accepted": 15,
+        "numeric": 15,
+        "citations": 15,
+        "pairs_recovered": 0
+      },
+      "metrics": {
+        "precision": {
+          "n": 5,
+          "d": 5,
+          "estimate": 1.0,
+          "wilson95": [
+            0.565518,
+            1
+          ]
+        },
+        "recall": {
+          "n": 5,
+          "d": 5,
+          "estimate": 1.0,
+          "wilson95": [
+            0.565518,
+            1
+          ]
+        },
+        "abstention": {
+          "n": 0,
+          "d": 15,
+          "estimate": 0.0,
+          "wilson95": [
+            0,
+            0.203883
+          ]
+        },
+        "value_coverage": {
+          "n": 15,
+          "d": 30,
+          "estimate": 0.5,
+          "wilson95": [
+            0.331541,
+            0.668459
+          ]
+        },
+        "numeric_accuracy": {
+          "n": 15,
+          "d": 15,
+          "estimate": 1.0,
+          "wilson95": [
+            0.796117,
+            1
+          ]
+        },
+        "grounded_numeric_citations": {
+          "n": 15,
+          "d": 15,
+          "estimate": 1.0,
+          "wilson95": [
+            0.796117,
+            1
+          ]
+        },
+        "both_baselines_recovered": {
+          "n": 0,
+          "d": 15,
+          "estimate": 0.0,
+          "wilson95": [
+            0,
+            0.203883
+          ]
+        }
+      },
+      "comparisons": [
+        {
+          "left": "P2022Q1",
+          "right": "P2023Q1",
+          "period": "2022Q1",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "25319"
+          ],
+          "expected": [
+            "25319",
+            "25319"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2022Q2",
+          "right": "P2023Q2",
+          "period": "2022Q2",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "30194"
+          ],
+          "expected": [
+            "30194",
+            "30194"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2022H1",
+          "right": "P2023H1",
+          "period": "2022H1",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "55513"
+          ],
+          "expected": [
+            "55513",
+            "55513"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2022Q3",
+          "right": "P2023Q3",
+          "period": "2022Q3",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "32170"
+          ],
+          "expected": [
+            "32170",
+            "32170"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2022M9",
+          "right": "P2023M9",
+          "period": "2022M9",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "87683"
+          ],
+          "expected": [
+            "87683",
+            "87683"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2023Q1",
+          "right": "P2024Q1",
+          "period": "2023Q1",
+          "metric": "tpv",
+          "status": "explicit notice",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            null,
+            "30270"
+          ],
+          "expected": [
+            "36986",
+            "30270"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2023Q2",
+          "right": "P2024Q2",
+          "period": "2023Q2",
+          "metric": "tpv",
+          "status": "explicit notice",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            null,
+            "34169"
+          ],
+          "expected": [
+            "42064",
+            "34169"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2023H1",
+          "right": "P2024H1",
+          "period": "2023H1",
+          "metric": "tpv",
+          "status": "explicit notice",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            null,
+            "64439"
+          ],
+          "expected": [
+            "79051",
+            "64439"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2023Q3",
+          "right": "P2024Q3",
+          "period": "2023Q3",
+          "metric": "tpv",
+          "status": "explicit notice",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            null,
+            "37839"
+          ],
+          "expected": [
+            "47256",
+            "37839"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2023M9",
+          "right": "P2024M9",
+          "period": "2023M9",
+          "metric": "tpv",
+          "status": "explicit notice",
+          "prediction": "definition",
+          "expected_change": true,
+          "observed": [
+            null,
+            "102278"
+          ],
+          "expected": [
+            "126307",
+            "102278"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2024Q1",
+          "right": "P2025Q1",
+          "period": "2024Q1",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "40727"
+          ],
+          "expected": [
+            "40727",
+            "40727"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2024Q2",
+          "right": "P2025Q2",
+          "period": "2024Q2",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "46328"
+          ],
+          "expected": [
+            "46328",
+            "46328"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2024H1",
+          "right": "P2025H1",
+          "period": "2024H1",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "87055"
+          ],
+          "expected": [
+            "87055",
+            "87055"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2024Q3",
+          "right": "P2025Q3",
+          "period": "2024Q3",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "50691"
+          ],
+          "expected": [
+            "50691",
+            "50691"
+          ],
+          "grounded_pair": false
+        },
+        {
+          "left": "P2024M9",
+          "right": "P2025M9",
+          "period": "2024M9",
+          "metric": "tpv",
+          "status": "no notice",
+          "prediction": "clear",
+          "expected_change": false,
+          "observed": [
+            null,
+            "137746"
+          ],
+          "expected": [
+            "137746",
+            "137746"
+          ],
+          "grounded_pair": false
+        }
+      ]
+    }
+  },
+  "input_sha256": {
+    "scope.json": "0549e1f2433e36108d5717f80f6dcb3db111671276386867052191b954f6fd00",
+    "sources.json": "e72fd123aaef70d0c33413b7f6dd95b19e3b30cfaf400e8444fe0049bcef68ae",
+    "labels.json": "8de2ade98e24fddeb297c98ef8b6945d1383b99e953c75b5cf92ced2a5e4ccbc"
+  },
+  "code_sha256": {
+    "evaluate.py": "c6258f85651eb7f6f328a41e5c85eb45c7be562528dc31ed5e2047bde41d85bf",
+    "engine/extract.py": "00d7cebf33d4c795353918bc270f305f73333af043b4a759fe836a838104b671",
+    "difference": "dad6217b2941f6a67cd036f27964e85082804676a4c55bb96b149e49c9303c71",
+    "engine/compare.py": "22b1818f78550f029c9c469d6905546952bdc7486d8bf23bbf7d4e95a2775837"
+  }
+}

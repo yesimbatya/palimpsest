@@ -1,0 +1,27 @@
+{
+  "issuer": "MELI",
+  "type": "10-Q",
+  "metric": "total payment volume",
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "pair_rule": "Every Q1, Q2 and Q3 published value compared with its same-period year-later comparator in next year\u2019s 10-Q. Include YTD as distinct fiscal periods for Q2 and Q3. Skip inaccessible originals or rows missing from either source. No M1, M2 or KSPI filing.",
+  "urls": {
+    "20220331": "https://www.sec.gov/Archives/edgar/data/1099590/000156276222000223/meli-20220331x10q.htm",
+    "20220630": "https://www.sec.gov/Archives/edgar/data/1099590/000156276222000334/meli-20220630x10q.htm",
+    "20220930": "https://www.sec.gov/Archives/edgar/data/1099590/000156276222000430/meli-20220930x10q.htm",
+    "20230331": "https://www.sec.gov/Archives/edgar/data/1099590/000109959023000013/meli-20230331.htm",
+    "20230630": "https://www.sec.gov/Archives/edgar/data/1099590/000109959023000020/meli-20230630.htm",
+    "20230930": "https://www.sec.gov/Archives/edgar/data/1099590/000109959023000033/meli-20230930.htm",
+    "20240331": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000017/meli-20240331.htm",
+    "20240630": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000026/meli-20240630.htm",
+    "20240930": "https://www.sec.gov/Archives/edgar/data/1099590/000109959024000042/meli-20240930.htm",
+    "20250331": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000028/meli-20250331.htm",
+    "20250630": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000044/meli-20250630.htm",
+    "20250930": "https://www.sec.gov/Archives/edgar/data/1099590/000109959025000051/meli-20250930.htm"
+  },
+  "url_note": "The 2022 filing names were corrected to x10q.htm after SEC index lookup. This fixes document links within the original accessions. The issuer, window and sampling rule stayed fixed."
+}

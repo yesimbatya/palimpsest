@@ -1,0 +1,224 @@
+site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_A01_archive_is_immutable_and_deduplicated (tests.test_acquire.ImportTest.test_A01_archive_is_immutable_and_deduplicated) ... ok
+test_A02_access_denial_stops_refresh (tests.test_acquire.ImportTest.test_A02_access_denial_stops_refresh) ... ok
+test_A11_EDGAR_refresh_ignores_embedded_instructions_and_quarantines_replacements (tests.test_acquire.ImportTest.test_A11_EDGAR_refresh_ignores_embedded_instructions_and_quarantines_replacements) ... ok
+test_A23_manual_metadata_is_not_a_clock (tests.test_acquire.ImportTest.test_A23_manual_metadata_is_not_a_clock) ... ok
+test_invalid_watchlist_and_no_contact_cannot_connect (tests.test_acquire.ImportTest.test_invalid_watchlist_and_no_contact_cannot_connect) ... ok
+test_spoofed_period_and_identity_are_rejected (tests.test_acquire.ImportTest.test_spoofed_period_and_identity_are_rejected) ... ok
+test_a_later_official_copy_can_verify_previously_undated_bytes (tests.test_acquire.PolicyTest.test_a_later_official_copy_can_verify_previously_undated_bytes) ... ok
+test_acquisition_uses_filing_table_names_only (tests.test_acquire.PolicyTest.test_acquisition_uses_filing_table_names_only) ... ok
+test_annual_report_with_sizable_inline_xbrl_header (tests.test_acquire.PolicyTest.test_annual_report_with_sizable_inline_xbrl_header) ... ok
+test_column_errors_and_naive_timestamps_require_review (tests.test_acquire.PolicyTest.test_column_errors_and_naive_timestamps_require_review) ... ok
+test_embedded_data_never_creates_extra_requests (tests.test_acquire.PolicyTest.test_embedded_data_never_creates_extra_requests) ... ok
+test_manual_known_copy_preserves_verified_provenance (tests.test_acquire.PolicyTest.test_manual_known_copy_preserves_verified_provenance) ... ok
+test_reference_hash_mismatch_cannot_be_silently_accepted (tests.test_acquire.PolicyTest.test_reference_hash_mismatch_cannot_be_silently_accepted) ... ok
+test_shared_limit_of_two_requests_per_second (tests.test_acquire.PolicyTest.test_shared_limit_of_two_requests_per_second) ... ok
+test_two_issuers_only_and_annual_selection_bounded (tests.test_acquire.PolicyTest.test_two_issuers_only_and_annual_selection_bounded) ... ok
+test_untrusted_filing_time_type_is_rejected (tests.test_acquire.PolicyTest.test_untrusted_filing_time_type_is_rejected) ... ok
+test_bad_origins_cannot_issue_request (tests.test_acquire.TransportTest.test_bad_origins_cannot_issue_request) ... ok
+test_denied_request_never_retried (tests.test_acquire.TransportTest.test_denied_request_never_retried) ... ok
+test_does_not_trust_redirects (tests.test_acquire.TransportTest.test_does_not_trust_redirects) ... ok
+test_invalid_contact_cannot_issue_request (tests.test_acquire.TransportTest.test_invalid_contact_cannot_issue_request) ... ok
+test_invalid_mime_and_oversize_refused (tests.test_acquire.TransportTest.test_invalid_mime_and_oversize_refused) ... ok
+test_transient_error_retried (tests.test_acquire.TransportTest.test_transient_error_retried) ... ok
+test_cases (tests.test_api.API.test_cases) ... ok
+test_fail_closed_requested_replay (tests.test_api.API.test_fail_closed_requested_replay) ... ok
+test_local (tests.test_api.API.test_local) ... ok
+test_refresh (tests.test_api.API.test_refresh) ... ok
+test_reviews (tests.test_api.API.test_reviews) ... ok
+test_separate_issuer_status_and_duplicates (tests.test_api.API.test_separate_issuer_status_and_duplicates) ... ok
+test_time (tests.test_api.API.test_time) ... ok
+test_cutoff (tests.test_compare.Compare.test_cutoff) ... ok
+test_day_boundary (tests.test_compare.Compare.test_day_boundary) ... ok
+test_empty_metric (tests.test_compare.Compare.test_empty_metric) ... ok
+test_guardrails (tests.test_compare.Compare.test_guardrails) ... ok
+test_no_duplicate (tests.test_compare.Compare.test_no_duplicate) ... ok
+test_partial_measure_is_a_coverage_issue (tests.test_compare.Compare.test_partial_measure_is_a_coverage_issue) ... ok
+test_reopen_and_private (tests.test_compare.Compare.test_reopen_and_private) ... ok
+test_unverified_scope_cannot_support_growth (tests.test_compare.Compare.test_unverified_scope_cannot_support_growth) ... ok
+test_workflow (tests.test_desk.DeskTest.test_workflow) ... skipped 'set PAL_DESK_TEST for browser tests'
+test_abstention_is_not_true_negative (tests.test_evaluate.EvaluatorTests.test_abstention_is_not_true_negative) ... ok
+test_citation (tests.test_evaluate.EvaluatorTests.test_citation) ... ok
+test_empty_ratio (tests.test_evaluate.EvaluatorTests.test_empty_ratio) ... ok
+test_explicit_notice_only (tests.test_evaluate.EvaluatorTests.test_explicit_notice_only) ... ok
+test_missing_positive (tests.test_evaluate.EvaluatorTests.test_missing_positive) ... ok
+test_wilson_perfect (tests.test_evaluate.EvaluatorTests.test_wilson_perfect) ... ok
+test_wrong_alert_class (tests.test_evaluate.EvaluatorTests.test_wrong_alert_class) ... ok
+test_manifest_against_optional_originals (tests.test_extract.EvidenceParityTests.test_manifest_against_optional_originals) ... ok
+test_ambiguous_comparison (tests.test_extract.ExtractTests.test_ambiguous_comparison) ... ok
+test_annual_preserves_local_currency_only (tests.test_extract.ExtractTests.test_annual_preserves_local_currency_only) ... ok
+test_annual_scope (tests.test_extract.ExtractTests.test_annual_scope) ... ok
+test_changed_values_are_read_from_text (tests.test_extract.ExtractTests.test_changed_values_are_read_from_text) ... ok
+test_chart_requires_units_review_and_unique_columns (tests.test_extract.ExtractTests.test_chart_requires_units_review_and_unique_columns) ... ok
+test_currency_guard (tests.test_extract.ExtractTests.test_currency_guard) ... ok
+test_dual_period_table (tests.test_extract.ExtractTests.test_dual_period_table) ... ok
+test_durations (tests.test_extract.ExtractTests.test_durations) ... ok
+test_issuer_and_date_checked (tests.test_extract.ExtractTests.test_issuer_and_date_checked) ... ok
+test_meli_does_not_guess_cause (tests.test_extract.ExtractTests.test_meli_does_not_guess_cause) ... ok
+test_meli_form_and_definition (tests.test_extract.ExtractTests.test_meli_form_and_definition) ... ok
+test_meli_missing_column_rejected (tests.test_extract.ExtractTests.test_meli_missing_column_rejected) ... ok
+test_original_ignores_other_segments_scripts_and_ytd (tests.test_extract.ExtractTests.test_original_ignores_other_segments_scripts_and_ytd) ... ok
+test_period_and_direction_mismatch (tests.test_extract.ExtractTests.test_period_and_direction_mismatch) ... ok
+test_recast_cannot_be_borrowed_from_another_note (tests.test_extract.ExtractTests.test_recast_cannot_be_borrowed_from_another_note) ... ok
+test_full_import (tests.test_import.ImportTests.test_full_import) ... ok
+test_missing_manifest (tests.test_import.ImportTests.test_missing_manifest) ... ok
+test_bounded_injection_with_enforced_spans (tests.test_investigate.InvestigationTests.test_bounded_injection_with_enforced_spans) ... ok
+test_historical_or_private_evidence_rejected_pre_prompt (tests.test_investigate.InvestigationTests.test_historical_or_private_evidence_rejected_pre_prompt) ... ok
+test_loopback_transport_cannot_follow_untrusted_redirect (tests.test_investigate.InvestigationTests.test_loopback_transport_cannot_follow_untrusted_redirect) ... ok
+test_model_meli (tests.test_investigate.InvestigationTests.test_model_meli) ... ok
+test_model_timeout (tests.test_investigate.InvestigationTests.test_model_timeout) ... ok
+test_network_disabled_if_port_unspecified_or_invalid (tests.test_investigate.InvestigationTests.test_network_disabled_if_port_unspecified_or_invalid) ... ok
+test_offline_has_no_hidden_fallback (tests.test_investigate.InvestigationTests.test_offline_has_no_hidden_fallback) ... ok
+test_one_retry_and_record_validation_failure (tests.test_investigate.InvestigationTests.test_one_retry_and_record_validation_failure) ... ok
+test_recording_requires_exact_evidence_ignoring_order (tests.test_investigate.InvestigationTests.test_recording_requires_exact_evidence_ignoring_order) ... ok
+test_reject_fabricated_or_misplaced_quotes_and_retain_no_claim (tests.test_investigate.InvestigationTests.test_reject_fabricated_or_misplaced_quotes_and_retain_no_claim) ... ok
+test_unsupported_inputs_abstain (tests.test_investigate.InvestigationTests.test_unsupported_inputs_abstain) ... ok
+test_both_sources_reconcile (tests.test_kaspi_annex.KaspiControl.test_both_sources_reconcile) ... ok
+test_fail_closed_on_incompatible_or_ambiguous_tables (tests.test_kaspi_annex.KaspiControl.test_fail_closed_on_incompatible_or_ambiguous_tables) ... ok
+test_modified_bytes_stop_the_verifier (tests.test_kaspi_annex.KaspiControl.test_modified_bytes_stop_the_verifier) ... ok
+test_reported_line_exceeds_both_implied_ranges (tests.test_kaspi_annex.KaspiControl.test_reported_line_exceeds_both_implied_ranges) ... ok
+test_select_quarter_by_heading_as_column_moves (tests.test_kaspi_annex.KaspiControl.test_select_quarter_by_heading_as_column_moves) ... ok
+test_acceptance_time_uses_seconds_and_an_explicit_zone (tests.test_msft.MicrosoftCase.test_acceptance_time_uses_seconds_and_an_explicit_zone) ... ok
+test_changed_bytes_fail_before_parsing (tests.test_msft.MicrosoftCase.test_changed_bytes_fail_before_parsing) ... ok
+test_conflicting_duplicate_context_is_not_accepted (tests.test_msft.MicrosoftCase.test_conflicting_duplicate_context_is_not_accepted) ... ok
+test_explicit_annual_dimension_and_hidden_negative_sign (tests.test_msft.MicrosoftCase.test_explicit_annual_dimension_and_hidden_negative_sign) ... ok
+test_false_total_even_when_column_still_sums (tests.test_msft.MicrosoftCase.test_false_total_even_when_column_still_sums) ... ok
+test_recast_flips_profit_growth_but_comparable_margin_declines (tests.test_msft.MicrosoftCase.test_recast_flips_profit_growth_but_comparable_margin_declines) ... ok
+test_rejects_backdated_evidence_and_mismatched_urls (tests.test_msft.MicrosoftCase.test_rejects_backdated_evidence_and_mismatched_urls) ... ok
+test_rejects_wrong_amount_or_wrong_type (tests.test_msft.MicrosoftCase.test_rejects_wrong_amount_or_wrong_type) ... ok
+test_source_manifest_and_reconciliation (tests.test_msft.MicrosoftCase.test_source_manifest_and_reconciliation) ... ok
+test_wrong_year_scale_issuer_currency_or_axis_is_not_comparable (tests.test_msft.MicrosoftCase.test_wrong_year_scale_issuer_currency_or_axis_is_not_comparable) ... ok
+test_bytes_must_match (tests.test_originals.OriginalChecks.test_bytes_must_match) ... ok
+test_changed_quote_rejected (tests.test_originals.OriginalChecks.test_changed_quote_rejected) ... ok
+test_fetch_mock_removes_fragment_and_pins_bytes (tests.test_originals.OriginalChecks.test_fetch_mock_removes_fragment_and_pins_bytes) ... ok
+test_no_fetch_by_default (tests.test_originals.OriginalChecks.test_no_fetch_by_default) ... ok
+test_identical_disclosures_make_identical_portable_data (tests.test_rebuild.Reproducibility.test_identical_disclosures_make_identical_portable_data) ... ok
+test_api_matches_removed_rows_at_every_boundary (tests.test_roundtrip.FullPath.test_api_matches_removed_rows_at_every_boundary) ... ok
+test_two_jobs_one_original_then_one_missing_attachment (tests.test_roundtrip.FullPath.test_two_jobs_one_original_then_one_missing_attachment) ... ok
+test_A06_equivalent_amounts_keep_raw_scale_and_precision (tests.test_scales.ScaleContracts.test_A06_equivalent_amounts_keep_raw_scale_and_precision) ... ok
+test_A07_quarter_does_not_match_nine_month_period (tests.test_scales.ScaleContracts.test_A07_quarter_does_not_match_nine_month_period) ... ok
+test_A09_unconverted_currency_and_other_period_are_rejected (tests.test_scales.ScaleContracts.test_A09_unconverted_currency_and_other_period_are_rejected) ... ok
+test_A09_zero_base_has_no_growth_percentage (tests.test_scales.ScaleContracts.test_A09_zero_base_has_no_growth_percentage) ... ok
+test_A24_same_gap_gets_different_decisions_at_different_precisions (tests.test_scales.ScaleContracts.test_A24_same_gap_gets_different_decisions_at_different_precisions) ... ok
+test_A04_annual_change_is_separate_from_historical_revision (tests.test_server_qa.ProjectionTests.test_A04_annual_change_is_separate_from_historical_revision) ... ok
+test_A09_cross_segment_volume_does_not_support_fee_bridge (tests.test_server_qa.ProjectionTests.test_A09_cross_segment_volume_does_not_support_fee_bridge) ... ok
+test_A09_definition_change_still_reports_zero_denominator (tests.test_server_qa.ProjectionTests.test_A09_definition_change_still_reports_zero_denominator) ... ok
+test_A14_day_precision_is_applied_to_full_projection (tests.test_server_qa.ProjectionTests.test_A14_day_precision_is_applied_to_full_projection) ... ok
+test_A14_unverified_day_timezone_is_ineligible (tests.test_server_qa.ProjectionTests.test_A14_unverified_day_timezone_is_ineligible) ... ok
+test_A13_no_future_review_in_list_detail_or_even_private_export (tests.test_server_qa.ReviewTests.test_A13_no_future_review_in_list_detail_or_even_private_export) ... ok
+test_A14_invalid_offset_never_returns_latest_or_internal_error (tests.test_server_qa.ReviewTests.test_A14_invalid_offset_never_returns_latest_or_internal_error) ... ok
+test_A16_pinned_export_rejects_stale_evidence_or_assessment (tests.test_server_qa.ReviewTests.test_A16_pinned_export_rejects_stale_evidence_or_assessment) ... ok
+test_append_only_and_round_trip (tests.test_store.SQLite.test_append_only_and_round_trip) ... ok
+test_concurrent_reviews_have_only_one_winner_per_revision (tests.test_store.SQLite.test_concurrent_reviews_have_only_one_winner_per_revision) ... ok
+test_history_and_lookup_are_parameterized (tests.test_store.SQLite.test_history_and_lookup_are_parameterized) ... ok
+test_idempotency_under_contention (tests.test_store.SQLite.test_idempotency_under_contention) ... ok
+test_invalid_writes_remain_invisible (tests.test_store.SQLite.test_invalid_writes_remain_invisible) ... ok
+test_memory_store_is_shared_across_worker_threads (tests.test_store.SQLite.test_memory_store_is_shared_across_worker_threads) ... ok
+test_stale_review_does_not_replace_or_insert (tests.test_store.SQLite.test_stale_review_does_not_replace_or_insert) ... ok
+
+----------------------------------------------------------------------
+Ran 116 tests in 5.517s
+
+OK (skipped=1)
+M1      3 observations   90949f3ec02b…
+M2      3 observations   ef740d6eacf9…
+KQ125   3 observations   17b7a38e6d4b…
+KQ225   3 observations   e79cae59db6f…
+K1      3 observations   731c739316b5…
+K2      6 observations   b7bbc7e5510e…
+KQ126   3 observations   bb853ca71315…
+KQ226   3 observations   747b37295cba…
+K3      3 observations   56e8a584a6a1…
+K4      2 observations   f1bdc4692454…
+20 boundaries × two representations matched truncated histories
+KSPI  2025Q1  rate  unresolved  -4  -10  -6  bp
+KSPI  2025Q2  rate  unresolved  -4  -11  -7  bp
+KSPI  2025Q3  rate  unresolved  -6  -8  -2  bp
+MELI  2022FY  tpv  issuer_confirmed  -23048  18.69  45.88  %
+MELI  2023FY  tpv  issuer_confirmed  -36083  7.57  34.02  %
+Verified 10 sources, 32 observations, 5 findings. Manifest 95df54a19a207e5c45877c9168b5ac1c91d7ec76f4973b68ad9c0d2a44c376d7
+K5 · Q3 2025 · 123,521 + 9,118 = 132,639 KZT million
+K6 · Q3 2025 · 123,521 + 9,118 = 132,639 KZT million
+Microsoft verified. 24 values and 8 cross-checks from 3 segment notes. Both consolidated totals reconcile. All SEC timestamps and HTML hashes matched.
+2025Q3 validated
+2025Q2 unavailable
+2025Q1 unavailable
+2023FY validated
+2022FY validated
+Snapshot data · 502222 → 43635 UTF-8 bytes
+✔ P01 Every snapshot, source, cutoff and note survives compaction (30.163387ms)
+✔ P02 Script delimiters, prototype keys, line endings and Unicode stay data (1.212629ms)
+✔ P03 Corruption, truncation, wrong entry kinds and invalid references stop decoding (3.585788ms)
+✔ P04 Repeated entries are immutable, including nested data (0.432909ms)
+Complete offline file · 494860 UTF-8 bytes
+✔ P05 The generated offline page is self-contained and has a fallback (323.751637ms)
+✔ UI01 Threshold is inclusive and never fires on a missing value (1.590015ms)
+✔ UI01 Three endpoints use one linear scale, including rising volumes (0.273493ms)
+✔ UI01 Both cases use calculated values, including the smaller quarters (0.324664ms)
+✔ UI02 Match the correct historical amount or rate in a shared passage (0.39467ms)
+✔ UI03 Replay keeps the target, withholds unavailable cases and restores choice (0.179583ms)
+✔ UI04 Draft identity follows period and evidence version (0.120794ms)
+✔ W6 dense labels stay vertically separated for every chart in the portable collection (0.299549ms)
+✔ W6 search across issuer names, dates, quote and amount (0.69923ms)
+✔ W5 accounting supplement is gated on the right source versions (0.278421ms)
+✔ W1 MSFT annual reports reverse the sign with exact rounding (39.465978ms)
+✔ W2 tab, CSV, grouping, quotes, BOM and parentheses (0.54893ms)
+✔ W2 no accidental inner join, no imputation (0.27906ms)
+✔ W3 exact half-away rounding and sign guard (0.516931ms)
+✔ W3 exact totals, with no tolerance for missing rows (0.472589ms)
+✔ W3 fail closed on bad cells, duplicates, no matches, unsupported formulas (0.834422ms)
+✔ W4 export includes unmatched rows, treated as text and no sample attribution (0.947015ms)
+✔ W3 Twitter filing example distinguishes changed mDAU from unchanged GAAP revenue (0.457855ms)
+✔ W1 margin bridge is independent of the mixed baseline (0.375169ms)
+✔ W2 exact rational bounds on 1,000 generated comparisons (26.918513ms)
+✔ W3 250-row reverse ordering, limit check, and exact values above the binary integer range (5.103518ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 500.646835
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> palimpsest@1.2.0 build
+> next build --webpack
+
+▲ Next.js 16.5.3 (webpack)
+✓ Running next.config.mjs took 15ms
+- Experiments (use with caution):
+  · cpus: 2
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.1s
+  Running TypeScript ...
+  Finished TypeScript in 1347ms ...
+  Collecting page data using 2 workers ...
+  Generating static pages using 2 workers (0/3) ...
+✓ Generating static pages using 2 workers (3/3) in 163ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+└ ○ /_not-found
+
+
+○  (Static)  prerendered as static content
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> palimpsest@1.2.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> palimpsest@1.2.0 preview
+> node portable.mjs
+
+Offline desk · 494860 bytes
+site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+Packaged app passed. 9 assets served. Five findings. Empty journal.

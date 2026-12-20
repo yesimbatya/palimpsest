@@ -1,0 +1,25 @@
+{
+  "name": "palimpsest",
+  "version": "1.3.0",
+  "description": "Local filing comparison and analyst-supplied table reconciliation",
+  "scripts": {
+    "build": "next build --webpack",
+    "preview": "node portable.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "cd .. && python3 bundle.py && node --test scripts/check-*.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

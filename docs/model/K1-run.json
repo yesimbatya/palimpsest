@@ -1,0 +1,92 @@
+{
+  "status": "validated",
+  "hypothesis": "The revised figure may include a different mix of fee-bearing transactions for the same period, even if tariffs stayed fixed.",
+  "question": "If both reports covered the same merchants and payment categories, would the historical take rates still differ?",
+  "citations": [
+    "K1",
+    "K2",
+    "K3",
+    "K4"
+  ],
+  "spans": [
+    {
+      "id": "K1",
+      "source_id": "K1",
+      "fact_id": null,
+      "concept": "rate",
+      "start": 82,
+      "end": 91,
+      "quote": "take rate"
+    },
+    {
+      "id": "K1",
+      "source_id": "K1",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 16,
+      "end": 19,
+      "quote": "TPV"
+    },
+    {
+      "id": "K2",
+      "source_id": "K2",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 75,
+      "end": 78,
+      "quote": "TPV"
+    },
+    {
+      "id": "K3",
+      "source_id": "K3",
+      "fact_id": null,
+      "concept": "rate",
+      "start": 111,
+      "end": 120,
+      "quote": "take-rate"
+    },
+    {
+      "id": "K3",
+      "source_id": "K3",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 34,
+      "end": 37,
+      "quote": "TPV"
+    },
+    {
+      "id": "K4",
+      "source_id": "K4",
+      "fact_id": null,
+      "concept": "volume",
+      "start": 0,
+      "end": 3,
+      "quote": "TPV"
+    }
+  ],
+  "attempts": 1,
+  "rejections": [],
+  "mode": "local",
+  "generated_at": "2026-12-17T15:49:55.815543+00:00",
+  "prompt_version": "payment-research/1.0",
+  "prompt_sha256": "8da33b66b73818fddbc0047726b6d1e5fec9f583a77af546ae00d99b267649c8",
+  "model": "qwen2.5-0.5b-instruct-q4_k_m",
+  "reason": "Local model selection. Controlled wording. Evidence links checked. Analyst judgment required.",
+  "input_sha256": "b9e94035aed264f2ce3f2ab74a596e71d7f9a47c0fa6cfb7d5a18931ac2176ed",
+  "evidence_sha256": "ce57a5ad881115fdbaa088a10a96dd6469edfbdd6cafa6fa7cb6f7aa8327cf2f",
+  "fingerprint": "b13418-b06819177",
+  "claim_kind": "hypothesis",
+  "selection": {
+    "lead": "B",
+    "test": "crosscheck"
+  },
+  "concept": "rate",
+  "rationale": "A rate alone cannot separate a change in the fee schedule from a change in the transactions it covers.",
+  "source_ids": [
+    "K1",
+    "K2",
+    "K3",
+    "K4"
+  ],
+  "fact_ids": []
+}

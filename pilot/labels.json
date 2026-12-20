@@ -1,0 +1,137 @@
+[
+  {
+    "left": "P2022Q1",
+    "right": "P2023Q1",
+    "period": "2022Q1",
+    "metric": "tpv",
+    "original": "25319",
+    "later": "25319",
+    "changed": false
+  },
+  {
+    "left": "P2022Q2",
+    "right": "P2023Q2",
+    "period": "2022Q2",
+    "metric": "tpv",
+    "original": "30194",
+    "later": "30194",
+    "changed": false
+  },
+  {
+    "left": "P2022Q3",
+    "right": "P2023Q3",
+    "period": "2022Q3",
+    "metric": "tpv",
+    "original": "32170",
+    "later": "32170",
+    "changed": false
+  },
+  {
+    "left": "P2022H1",
+    "right": "P2023H1",
+    "period": "2022H1",
+    "metric": "tpv",
+    "original": "55513",
+    "later": "55513",
+    "changed": false
+  },
+  {
+    "left": "P2022M9",
+    "right": "P2023M9",
+    "period": "2022M9",
+    "metric": "tpv",
+    "original": "87683",
+    "later": "87683",
+    "changed": false
+  },
+  {
+    "left": "P2023Q1",
+    "right": "P2024Q1",
+    "period": "2023Q1",
+    "metric": "tpv",
+    "original": "36986",
+    "later": "30270",
+    "changed": true
+  },
+  {
+    "left": "P2023Q2",
+    "right": "P2024Q2",
+    "period": "2023Q2",
+    "metric": "tpv",
+    "original": "42064",
+    "later": "34169",
+    "changed": true
+  },
+  {
+    "left": "P2023Q3",
+    "right": "P2024Q3",
+    "period": "2023Q3",
+    "metric": "tpv",
+    "original": "47256",
+    "later": "37839",
+    "changed": true
+  },
+  {
+    "left": "P2023H1",
+    "right": "P2024H1",
+    "period": "2023H1",
+    "metric": "tpv",
+    "original": "79051",
+    "later": "64439",
+    "changed": true
+  },
+  {
+    "left": "P2023M9",
+    "right": "P2024M9",
+    "period": "2023M9",
+    "metric": "tpv",
+    "original": "126307",
+    "later": "102278",
+    "changed": true
+  },
+  {
+    "left": "P2024Q1",
+    "right": "P2025Q1",
+    "period": "2024Q1",
+    "metric": "tpv",
+    "original": "40727",
+    "later": "40727",
+    "changed": false
+  },
+  {
+    "left": "P2024Q2",
+    "right": "P2025Q2",
+    "period": "2024Q2",
+    "metric": "tpv",
+    "original": "46328",
+    "later": "46328",
+    "changed": false
+  },
+  {
+    "left": "P2024Q3",
+    "right": "P2025Q3",
+    "period": "2024Q3",
+    "metric": "tpv",
+    "original": "50691",
+    "later": "50691",
+    "changed": false
+  },
+  {
+    "left": "P2024H1",
+    "right": "P2025H1",
+    "period": "2024H1",
+    "metric": "tpv",
+    "original": "87055",
+    "later": "87055",
+    "changed": false
+  },
+  {
+    "left": "P2024M9",
+    "right": "P2025M9",
+    "period": "2024M9",
+    "metric": "tpv",
+    "original": "137746",
+    "later": "137746",
+    "changed": false
+  }
+]
